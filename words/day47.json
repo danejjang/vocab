@@ -1,0 +1,960 @@
+{
+ "day": "DAY 47",
+ "words": [
+  {
+   "no": "2301",
+   "word": "all eyes and ears",
+   "ph": "",
+   "pos": "숙",
+   "mean": "주의를 기울이는, 조심성있는",
+   "ex": "I'm <b>all eyes and ears</b>.",
+   "exKo": "나는 (지금) 상당히 집중하고 있어. (해설: 눈과 귀를 다 열고 주의를 기울인다는 의미.)",
+   "derived": [],
+   "syn": [
+    [
+     "attentive",
+     "주의깊은, 조심성 있는"
+    ],
+    [
+     "alert",
+     "경계하는, 민감한"
+    ]
+   ]
+  },
+  {
+   "no": "2302",
+   "word": "anything but",
+   "ph": "",
+   "pos": "숙",
+   "mean": "결코 -이 아닌",
+   "ex": "The hotel was <b>anything but</b> cheap.",
+   "exKo": "그 호텔은 결코 싸지 않았다.",
+   "derived": [
+    [
+     "all but",
+     "거의 (= almost/nearly)"
+    ],
+    [
+     "nothing but",
+     "단지 (= only)"
+    ]
+   ],
+   "syn": [
+    [
+     "never",
+     "절대 -아닌"
+    ]
+   ]
+  },
+  {
+   "no": "2303",
+   "word": "ask after",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에 대해 안부를 묻다",
+   "ex": "Nice of you to <b>ask after</b> five years.",
+   "exKo": "5년 동안의 안부를 물어주셔서 고마워요.",
+   "derived": [
+    [
+     "ask",
+     "묻다, 요청하다, 요구하다"
+    ]
+   ],
+   "syn": [
+    [
+     "inquire after",
+     "안부를 묻다"
+    ],
+    [
+     "say hello to, give one's best regards to",
+     "안부를 전하다"
+    ]
+   ]
+  },
+  {
+   "no": "2304",
+   "word": "at a loss",
+   "ph": "",
+   "pos": "숙",
+   "mean": "당황하여, 어쩔 줄을 몰라서",
+   "ex": "I am <b>at a loss</b> as to how to handle this problem.",
+   "exKo": "이번 문제를 어떻게 처리할지 저는 속수무책입니다. (해설: lost는 '길을 잃은'이라는 의미 외에도 '정신이 없는'이라는 의미 또한 갖는다.)",
+   "derived": [],
+   "syn": [
+    [
+     "in confusion",
+     "당황하여, 곤혹스러운"
+    ]
+   ]
+  },
+  {
+   "no": "2305",
+   "word": "at second hand",
+   "ph": "",
+   "pos": "숙",
+   "mean": "간접적으로, 간접의, 중고의",
+   "ex": "I learned of that <b>at second hand</b> from my father when I was a child.",
+   "exKo": "나는 어렸을 때 그것을 아버지로부터 간접적으로 배웠다.",
+   "derived": [],
+   "syn": [
+    [
+     "indirect",
+     "간접적인"
+    ],
+    [
+     "round-about",
+     "간접의, 우회적인"
+    ],
+    [
+     "used",
+     "중고의"
+    ]
+   ]
+  },
+  {
+   "no": "2306",
+   "word": "at best",
+   "ph": "",
+   "pos": "숙",
+   "mean": "잘해봐야, 기껏해야, 좋아봤자",
+   "ex": "His links with the organization turned out to be, <b>at best</b>, tenuous.",
+   "exKo": "그가 그 단체와 맺고 있는 관계는, 아무리 좋게 봐도 보잘것없는 것으로 드러났다.",
+   "derived": [
+    [
+     "at most",
+     "많아봐야"
+    ],
+    [
+     "at least",
+     "적어도, 최소한"
+    ]
+   ],
+   "syn": [
+    [
+     "at the utmost",
+     "기껏해야"
+    ]
+   ]
+  },
+  {
+   "no": "2307",
+   "word": "at length",
+   "ph": "",
+   "pos": "숙",
+   "mean": "드디어, 상세히",
+   "ex": "He found his way to the place <b>at length</b>.",
+   "exKo": "그는 드디어 목적지에 닿았다.",
+   "derived": [],
+   "syn": [
+    [
+     "finally",
+     "마침내"
+    ],
+    [
+     "eventually",
+     "결국, 마침내"
+    ],
+    [
+     "in the end",
+     "결국, 마지막에는"
+    ],
+    [
+     "ultimately",
+     "마침내, 최후로"
+    ],
+    [
+     "in the long run",
+     "결국에는"
+    ]
+   ]
+  },
+  {
+   "no": "2308",
+   "word": "at one's disposal",
+   "ph": "",
+   "pos": "숙",
+   "mean": "마음대로, 임의의, 누구 마음대로 쓸 수 있는",
+   "ex": "Tanner had a lot of cash <b>at his disposal</b>.",
+   "exKo": "테너는 마음대로 쓸 수 있는 현금을 많이 가지고 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "at will",
+     "마음대로, 뜻대로"
+    ],
+    [
+     "freely",
+     "마음대로, 자유롭게"
+    ],
+    [
+     "at the discretion of",
+     "-의 재량대로, 좋을 대로"
+    ]
+   ]
+  },
+  {
+   "no": "2309",
+   "word": "at the cost of",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 희생하고",
+   "ex": "Perfectionists struggle over little things <b>at the cost of</b> their larger objectives.",
+   "exKo": "완벽주의자들은 큰 목표를 희생해가면서까지 작은 일에 집착한다.",
+   "derived": [],
+   "syn": [
+    [
+     "at the expense of",
+     "-을 희생하여"
+    ]
+   ]
+  },
+  {
+   "no": "2310",
+   "word": "at the mercy of",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에 좌우되는",
+   "ex": "I'm not going to put myself <b>at the mercy of</b> the bank.",
+   "exKo": "난 내 자신이 은행에 휘둘리게 하지 않을 거예요. (해설: \"누군가의 자비심에 '좌우되는'\"을 연상.)",
+   "derived": [],
+   "syn": [
+    [
+     "dependent on",
+     "-에 달려 있는, -에 의존하는"
+    ],
+    [
+     "subject to",
+     "-에 따르는, -에 영향받는"
+    ]
+   ]
+  },
+  {
+   "no": "2311",
+   "word": "a piece of cake",
+   "ph": "",
+   "pos": "숙",
+   "mean": "누워서 떡먹기",
+   "ex": "Writing an English letter is <b>a piece of cake</b> to her.",
+   "exKo": "영어로 편지를 쓰는 것은 그녀에게 쉬운 일이다.",
+   "derived": [],
+   "syn": [
+    [
+     "very easy",
+     "매우 쉬운"
+    ]
+   ]
+  },
+  {
+   "no": "2312",
+   "word": "across the board",
+   "ph": "",
+   "pos": "숙",
+   "mean": "전체적인, 전면적인",
+   "ex": "The store will give the discount <b>across the board</b>.",
+   "exKo": "그 가게는 전 품목에 걸쳐 할인해 줄 것이다. (해설: '위-아래', '좌우' 전체적으로의 의미.)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2313",
+   "word": "all thumbs",
+   "ph": "",
+   "pos": "숙",
+   "mean": "서투른, 손재주가 없는",
+   "ex": "Adolescents are known for making stupid decisions, barely able to plan beyond the next minute, <b>all thumbs</b> when juggling several tasks.",
+   "exKo": "청소년들은 다음 순간을 넘어서 계획을 세울 수도 없고, 여러 가지 일을 동시에 처리할 때 서툴러서, 어리석은 결정을 내리는 것으로 알려져 있다. (해설: '열 손가락이 모두 두껍고 짧은 엄지손가락 같다'라는 의미로, 물건을 쉽사리 잡지 못하는 서툰 동작을 연상.)",
+   "derived": [],
+   "syn": [
+    [
+     "clumsy",
+     "서툰"
+    ],
+    [
+     "maladroit",
+     "서툰"
+    ]
+   ]
+  },
+  {
+   "no": "2314",
+   "word": "the apple of one's[the] eye",
+   "ph": "",
+   "pos": "숙",
+   "mean": "매우 소중한 것(사람)",
+   "ex": "My oh my, walking by, who's <b>the apple of my eye</b>?",
+   "exKo": "내 옆에서 걷는 사람보다 소중한 사람이 있을까? (해설: 예전에는 동공을 사과에 비유하기도 했다. \"눈에 있는 동공이 무척 소중하므로\" 소중한 존재를 일컫는 말이 되었다.)",
+   "derived": [],
+   "syn": [
+    [
+     "something precious",
+     "소중한 것"
+    ]
+   ]
+  },
+  {
+   "no": "2315",
+   "word": "be fond of",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 좋아하다",
+   "ex": "It is said in the novel that \"to <b>be fond of</b> dancing was a certain step towards falling in love\".",
+   "exKo": "춤을 좋아하는 것은 사랑에 빠지는 확실한 단계라고 소설책에 쓰여 있었다.",
+   "derived": [],
+   "syn": [
+    [
+     "have a liking for",
+     "-을 좋아하다"
+    ]
+   ]
+  },
+  {
+   "no": "2316",
+   "word": "by all means",
+   "ph": "",
+   "pos": "숙",
+   "mean": "어떤 일이 있어도, 모든, 물론",
+   "ex": "Citizens of the town put out the fire <b>by all means</b> available.",
+   "exKo": "마을 주민들은 가능한 모든 수단을 동원해서 화재를 진압했다.",
+   "derived": [],
+   "syn": [
+    [
+     "on all accounts",
+     "어떤 일이 있어도, 아무래도"
+    ],
+    [
+     "no matter what",
+     "무슨 일이 있어도"
+    ],
+    [
+     "by no means",
+     "결코 -이 아닌"
+    ]
+   ]
+  },
+  {
+   "no": "2317",
+   "word": "at the drop of a hat",
+   "ph": "",
+   "pos": "숙",
+   "mean": "즉시, 지체 없이",
+   "ex": "The company cannot expect me to move my home and family <b>at the drop of a hat</b>.",
+   "exKo": "내가 즉각 집과 가족을 옮겨갈 거라고 회사가 바랄 수는 없다. (해설: 예전에는 경주/경마의 시작을 알리기 위해 쓰고 있던 모자를 벗어 던짐. 따라서 (모자를 벗자마자) '즉시'의 의미로 쓰임.)",
+   "derived": [],
+   "syn": [
+    [
+     "immediately",
+     "즉시"
+    ],
+    [
+     "without hesitation",
+     "즉시, 지체없이"
+    ]
+   ]
+  },
+  {
+   "no": "2318",
+   "word": "at stake",
+   "ph": "",
+   "pos": "숙",
+   "mean": "위태로운, 위험에 처한",
+   "ex": "Officials at the National Institute of Health say that Severe Acute Respiratory Syndrome(SARS) is spreading and all children under five are <b>at stake</b>.",
+   "exKo": "국립건강협회 공무원들은 심각한 급성 호흡기 증후군이 퍼지고 있으며, 5세 미만의 모든 아이들이 위험하다고 얘기한다. (해설: 서부 개척 시기에 말뚝(= stake)에 금을 그어놓고 말발굽을 던지는 돈 내기 놀이를 했었는데, 여기에서 파생되었다는 설이 있다.)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2319",
+   "word": "bear - in mind",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 명심하다, 마음에 새기다",
+   "ex": "<b>Bear in mind</b> that the document is for your eyes only.",
+   "exKo": "그 문서는 1급 기밀임을 명심해라.",
+   "derived": [],
+   "syn": [
+    [
+     "take to heart",
+     "명심하다, 유념하다"
+    ],
+    [
+     "learn by heart",
+     "심장에 새기다"
+    ]
+   ]
+  },
+  {
+   "no": "2320",
+   "word": "between ourselves",
+   "ph": "",
+   "pos": "숙",
+   "mean": "우리끼리 이야긴데, 은밀하게",
+   "ex": "<b>Between ourselves</b>, he carried a torch for me in our high school days.",
+   "exKo": "우리끼리 얘긴데, 고등학교 때 그는 나를 짝사랑했었어. (해설: 둘 사이만의 이야기이므로 \"비밀스럽게\"의 의미로 쓰임.)",
+   "derived": [],
+   "syn": [
+    [
+     "confidentially speaking",
+     "비밀리에 말하다"
+    ]
+   ]
+  },
+  {
+   "no": "2321",
+   "word": "burst into",
+   "ph": "",
+   "pos": "숙",
+   "mean": "갑자기 시작하다",
+   "ex": "He <b>burst into</b> tears and stormed off.",
+   "exKo": "그가 갑자기 울음을 터뜨리며 뛰쳐나가 버렸다.",
+   "derived": [
+    [
+     "burst into tears",
+     "갑자기 눈물을 쏟다"
+    ]
+   ],
+   "syn": [
+    [
+     "break into",
+     "갑자기 시작하다, 침입하다"
+    ]
+   ]
+  },
+  {
+   "no": "2322",
+   "word": "by far",
+   "ph": "",
+   "pos": "숙",
+   "mean": "훨씬, 단연코",
+   "ex": "This isn't to point out that skills are more important than money <b>by far</b>.",
+   "exKo": "이것은 기술이 돈보다 훨씬 더 중요하다는 것은 아니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2323",
+   "word": "by leaps and bounds",
+   "ph": "",
+   "pos": "숙",
+   "mean": "순조롭게, 급속하게",
+   "ex": "In South Korea, Christianity has grown <b>by leaps and bounds</b> in the last half of the 20th century.",
+   "exKo": "한국에서, 기독교가 20세기 마지막 하반기에 급속도로 성장했다. (해설: 토끼가 뛰어가는 모습을 연상.)",
+   "derived": [
+    [
+     "by leaps and bounce",
+     "껑충껑충 뛰어서, 매우 빠르게"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "2324",
+   "word": "beat around the bush",
+   "ph": "",
+   "pos": "숙",
+   "mean": "빙 둘러 말하다",
+   "ex": "Instead of <b>beating around the bush</b>, she explained her objection in very clear terms.",
+   "exKo": "빙 둘러 말하는 대신 그녀는 분명한 어조로 반대하는 이유를 설명했어요.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2325",
+   "word": "be fed up with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "싫증나다, -에 진저리가 나다",
+   "ex": "People <b>are fed up with</b> all these traffic jams.",
+   "exKo": "사람들이 이 모든 교통체증에 신물을 내고 있다. (해설: (지나치게 많이 먹어서) 질린다는 의미이다.)",
+   "derived": [
+    [
+     "put up with",
+     "참다"
+    ],
+    [
+     "catch up with",
+     "따라잡다"
+    ],
+    [
+     "keep up with",
+     "뒤쳐지지 않다"
+    ],
+    [
+     "come up with",
+     "고안하다, 제안하다"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "2326",
+   "word": "beef up",
+   "ph": "",
+   "pos": "숙",
+   "mean": "강화하다, 증강하다",
+   "ex": "The prospect of facing an unfriendly Russia once more might force the Cliton Administration to begin <b>beefing up</b> military spending, dashing hopes for reducing the budget deficit.",
+   "exKo": "비우호적인 러시아와 대면한다는 전망은 다시 한 번 클린턴 행정부로 하여금 군비지출 증강을 시작하도록 해서 예산 적자를 줄이고자 하는 희망을 꺾을지도 모른다. (해설: 여기서 beef는 \"근육\"을 뜻하며, '근육량을 늘리다 → 강화시키다'의 의미.)",
+   "derived": [],
+   "syn": [
+    [
+     "reinforce",
+     "강화(증강, 보강)하다"
+    ]
+   ]
+  },
+  {
+   "no": "2327",
+   "word": "be up to one's ears with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "매우 바쁘다",
+   "ex": "I would like to go with you but I <b>am up to my ears</b> in preparations for the conferences.",
+   "exKo": "나는 당신과 함께 가고 싶지만, 나는 회의 준비로 바쁘다.",
+   "derived": [],
+   "syn": [
+    [
+     "be busy -ing/with (N)",
+     "바쁘다"
+    ],
+    [
+     "have (A)'s hands full with",
+     "바쁘다"
+    ]
+   ]
+  },
+  {
+   "no": "2328",
+   "word": "bite the bullet",
+   "ph": "",
+   "pos": "숙",
+   "mean": "고통을 꾹 참다, 안 좋은 상황을 견디다",
+   "ex": "If we do not <b>bite the bullet</b>, we shall suffer as a result.",
+   "exKo": "우리가 지금 참지 않으면 그로 인해 고통을 당할 것이다. (해설: 마취제가 없던 옛날에 수저 등을 입에 물고 고통을 견디던 모습에서 파생되었다.)",
+   "derived": [],
+   "syn": [
+    [
+     "tolerate",
+     "견디다, 참다"
+    ],
+    [
+     "endure",
+     "참다, 견디다"
+    ],
+    [
+     "put up with",
+     "참다"
+    ]
+   ]
+  },
+  {
+   "no": "2329",
+   "word": "bone up on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "복습하다, 공부하다",
+   "ex": "You had better <b>bone up on</b> irregular verbs for the exam.",
+   "exKo": "시험에 대비해서 불규칙 동사를 철저히 공부해 두는 것이 좋다.",
+   "derived": [],
+   "syn": [
+    [
+     "review",
+     "복습하다"
+    ],
+    [
+     "brush up on",
+     "복습하다"
+    ]
+   ]
+  },
+  {
+   "no": "2330",
+   "word": "comply with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "따르다, 응하다",
+   "ex": "They refused to <b>comply with</b> the UN resolution.",
+   "exKo": "그들은 유엔 결의 사항에 따르기를 거부했다.",
+   "derived": [],
+   "syn": [
+    [
+     "accommodate oneself",
+     "순응하다"
+    ],
+    [
+     "abide by",
+     "준수하다"
+    ],
+    [
+     "adhere to",
+     "고수하다"
+    ]
+   ]
+  },
+  {
+   "no": "2331",
+   "word": "by the skin of one's teeth",
+   "ph": "",
+   "pos": "숙",
+   "mean": "가까스로, 간신히",
+   "ex": "I caught the train <b>by the skin of my teeth</b>.",
+   "exKo": "나는 가까스로 기차를 잡았다.",
+   "derived": [],
+   "syn": [
+    [
+     "with the narrow margin of safety",
+     "가까스로"
+    ]
+   ]
+  },
+  {
+   "no": "2332",
+   "word": "break down",
+   "ph": "",
+   "pos": "숙",
+   "mean": "고장나다, 분해(분석)하다",
+   "ex": "Our stomachs are filled with enzymes which can <b>break down</b> both meat and vegetables.",
+   "exKo": "우리의 위는 고기와 채소 모두를 분해할 수 있는 효소가 있다.",
+   "derived": [
+    [
+     "do up",
+     "고치다(= fix, repair)"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "2333",
+   "word": "break the ice",
+   "ph": "",
+   "pos": "숙",
+   "mean": "어색한 분위기를 깨다",
+   "ex": "Everyone at the meeting seemed tense, so I <b>broke the ice</b> with a joke.",
+   "exKo": "회의에서 모두들 긴장한 것처럼 보여서 내가 농담으로 분위기를 누그러뜨렸다. (해설: 입이 얼어붙는 듯한 썰렁하고 어색한 자리에서 침묵을 깬다는 의미이다.)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2334",
+   "word": "bring to an end",
+   "ph": "",
+   "pos": "숙",
+   "mean": "끝내다, 마치다",
+   "ex": "Steps must be taken to prevent their use by irresponsible governments to <b>bring to an end</b> the inevitable destruction of life on earth.",
+   "exKo": "지구에 불가피한 생명의 파괴를 끝내기 위해 무책임한 정부에 의한 핵무기 사용을 막으려는 조치들이 취해져야 한다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2335",
+   "word": "come down with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "(병에) 걸리다",
+   "ex": "After running home in the rain last night, it seems I've <b>come down with</b> a cold.",
+   "exKo": "어제 비를 맞으며 집으로 달려왔더니 감기에 걸린 것 같다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2336",
+   "word": "carry out",
+   "ph": "",
+   "pos": "숙",
+   "mean": "수행하다, 실행하다",
+   "ex": "We do not ordinarily <b>carry out</b> this type of work.",
+   "exKo": "우리가 보통 때는 이런 종류의 일을 실행하지 않는다.",
+   "derived": [
+    [
+     "carry on",
+     "계속하다"
+    ]
+   ],
+   "syn": [
+    [
+     "conduct",
+     "실시하다, 수행하다"
+    ],
+    [
+     "implement",
+     "시행하다"
+    ],
+    [
+     "fulfill",
+     "이루다, 이행하다"
+    ],
+    [
+     "perform",
+     "수행하다"
+    ]
+   ]
+  },
+  {
+   "no": "2337",
+   "word": "catch on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "유행하다, 이해하다",
+   "ex": "Fashions of the past often <b>catch on</b> again among young people.",
+   "exKo": "종종 과거의 스타일이 젊은 사람들 사이에서 다시 유행합니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2338",
+   "word": "come across",
+   "ph": "",
+   "pos": "숙",
+   "mean": "(우연히) 만나다",
+   "ex": "Australian beachgoers were amazed to <b>come across</b> this little reptile.",
+   "exKo": "호주의 해수욕을 즐기는 사람들은 이 작은 파충류를 우연히 만나게 되어 놀랐다.",
+   "derived": [],
+   "syn": [
+    [
+     "meet by chance",
+     "우연히 만나다"
+    ],
+    [
+     "run across",
+     "-을 우연히 만나다"
+    ],
+    [
+     "bump into",
+     "마주치다, 만나다"
+    ],
+    [
+     "stumble upon",
+     "우연히 만나다"
+    ]
+   ]
+  },
+  {
+   "no": "2339",
+   "word": "come by",
+   "ph": "",
+   "pos": "숙",
+   "mean": "획득하다, 얻다",
+   "ex": "Jobs are hard to <b>come by</b> these days.",
+   "exKo": "요즘은 일자리를 구하기가 어렵다.",
+   "derived": [],
+   "syn": [
+    [
+     "gain",
+     "얻다, 획득하다"
+    ],
+    [
+     "acquire",
+     "획득하다, 얻다"
+    ],
+    [
+     "obtain",
+     "얻다, 입수하다, 획득하다"
+    ],
+    [
+     "secure",
+     "확보하다, 보장하다"
+    ]
+   ]
+  },
+  {
+   "no": "2340",
+   "word": "chip in",
+   "ph": "",
+   "pos": "숙",
+   "mean": "기부하다",
+   "ex": "I haven't much money but I'll <b>chip in</b> what I can.",
+   "exKo": "돈이 많은 건 아니지만 내가 할 수 있는 만큼 나도 기부할게. (해설: 도박장에서 칩(chip)을 불우이웃 성금함 안에(in) 기부함으로 운을 빌었다는 데에서 유래함.)",
+   "derived": [],
+   "syn": [
+    [
+     "contribute",
+     "기여, 기부하다"
+    ],
+    [
+     "pitch in",
+     "돕다, 협력하다"
+    ],
+    [
+     "donate",
+     "기부하다"
+    ]
+   ]
+  },
+  {
+   "no": "2341",
+   "word": "call it a day[night]",
+   "ph": "",
+   "pos": "숙",
+   "mean": "끝내다, 마무리하다",
+   "ex": "I think we'd better <b>call it a day</b>.",
+   "exKo": "나는 우리가 일을 끝마치는 것이 낫다고 생각한다. (참고: Let's call it a day. \"오늘은 여기까지 하자.\"로 생활영어 빈출.)",
+   "derived": [],
+   "syn": [
+    [
+     "wrap up",
+     "마치다, 마무리하다"
+    ]
+   ]
+  },
+  {
+   "no": "2342",
+   "word": "come natural to",
+   "ph": "",
+   "pos": "숙",
+   "mean": "아주 쉽다",
+   "ex": "Since several members of his family have been literary people, writing <b>come natural to</b> John.",
+   "exKo": "그의 가족 여러 멤버들이 문학적인 사람들이었기 때문에 글을 쓰는 것은 존에게 쉬웠다. (해설: natural은 \"타고나다, 자연스럽다\"라는 뜻으로, \"타고나게 잘한다\"의 의미.)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2343",
+   "word": "come to terms (with)",
+   "ph": "",
+   "pos": "숙",
+   "mean": "화해하다, 타협하다, 감수하다",
+   "ex": "We will have to <b>come to terms with</b> the new financial situation.",
+   "exKo": "우리는 새로운 재정적 상황을 감수해야만 할 것이다. (해설: come to terms (with) (-와) 합의에 이르다)",
+   "derived": [],
+   "syn": [
+    [
+     "reconcile",
+     "화해시키다, 조화시키다"
+    ]
+   ]
+  },
+  {
+   "no": "2344",
+   "word": "cook one's goose",
+   "ph": "",
+   "pos": "숙",
+   "mean": "망치다",
+   "ex": "Are you trying to <b>cook my goose</b>?",
+   "exKo": "내 계획을 망쳐 놓으려는 거야? (해설: 이솝우화에 나오는 황금알을 낳는 거위를 요리한다는 의미로, (욕심에) \"일을 망치다\"는 의미.)",
+   "derived": [],
+   "syn": [
+    [
+     "ruin",
+     "망치다"
+    ],
+    [
+     "spoil",
+     "망치다"
+    ],
+    [
+     "mess up",
+     "망치다"
+    ],
+    [
+     "screw up",
+     "망치다"
+    ]
+   ]
+  },
+  {
+   "no": "2345",
+   "word": "crack down (on)",
+   "ph": "",
+   "pos": "숙",
+   "mean": "엄하게 단속하다",
+   "ex": "Police <b>cracked down</b> on the selling of liquors to minors.",
+   "exKo": "경찰은 미성년자에게 술을 판매하는 것을 단속했다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2346",
+   "word": "cut back on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "줄이다",
+   "ex": "A majority of industries started to <b>cut back on</b> labor cost in the wake of the energy shortage.",
+   "exKo": "대다수의 산업체들이 에너지 부족 이후에 노동경비를 줄이기 시작했다.",
+   "derived": [],
+   "syn": [
+    [
+     "lessen",
+     "줄이다"
+    ],
+    [
+     "reduce",
+     "줄이다, 축소하다, 낮추다"
+    ],
+    [
+     "economize",
+     "절약하다, 아끼다"
+    ]
+   ]
+  },
+  {
+   "no": "2347",
+   "word": "cut no ice",
+   "ph": "",
+   "pos": "숙",
+   "mean": "아무런 효과가 없다",
+   "ex": "This sort of thing will <b>cut no ice</b> on the international market.",
+   "exKo": "이런 종류의 것은 국제시장에 내놔도 아무런 효과가 없을 것이다. (해설: get very far, go somewhere(어딘가로 가다/=잘나가다/=성공하다)와 반대되는 의미로, \"스케이트를 타고 얼음을 지치고(cut) 앞으로 나아가지 못하는 상황\"을 나타낸다.)",
+   "derived": [],
+   "syn": [
+    [
+     "be ineffective",
+     "효과없다"
+    ]
+   ]
+  },
+  {
+   "no": "2348",
+   "word": "dawn on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "생각이 떠오르다, 깨닫게 되다",
+   "ex": "Suddenly it <b>dawned on</b> me that I forgot to submit the homework.",
+   "exKo": "숙제 제출을 깜빡했다는 사실이 갑자기 생각났다. (해설: 무언가가 밝게 생각나는 것이 아니라 \"새벽녘에 동이 트듯\" 생각이 어스름히 밝게 떠오르는 모습을 연상.)",
+   "derived": [],
+   "syn": [
+    [
+     "realize",
+     "깨닫다, 실현시키다"
+    ],
+    [
+     "grasp",
+     "파악하다, 이해하다"
+    ]
+   ]
+  },
+  {
+   "no": "2349",
+   "word": "do good (to (A))",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에 이익이 되다",
+   "ex": "50 pounds would <b>do good to</b> subsidize the training of an unemployed teenager.",
+   "exKo": "50파운드면 실직 상태에 있는 십대들을 위한 교육을 보조하는 데 도움이 될 것이다.",
+   "derived": [
+    [
+     "do harm to (A)",
+     "-에게 해가 되다 (참고: do (A) good[harm]으로 쓰는 것도 가능, '(A)에게 이익이 되다[해를 끼치다]'의 의미.)"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "2350",
+   "word": "do without",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-없이 지내다, -없이 살다",
+   "ex": "If they can't get it to us in time, we'll just have to <b>do without</b>.",
+   "exKo": "그들이 우리에게 그것을 시간 내에 못 갖다 주면 우린 그냥 그것 없이 견뎌야 할 것이다.",
+   "derived": [],
+   "syn": [
+    [
+     "dispense with",
+     "-없이 지내다"
+    ],
+    [
+     "go without",
+     "-없이 지내다"
+    ]
+   ]
+  }
+ ]
+}
