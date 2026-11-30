@@ -1,0 +1,890 @@
+{
+ "day": "DAY 46",
+ "words": [
+  {
+   "no": "2251",
+   "word": "play down",
+   "ph": "",
+   "pos": "숙",
+   "mean": "경시하다, 평가절하하다",
+   "ex": "Center officials <b>play down</b> the troubles, saying they are typical of any start-up operation.",
+   "exKo": "센터 관계자들은 이런 문제들이 전형적인 스타트업 운영상의 일부라고 평가절하한다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2252",
+   "word": "have the guts",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-할 용기가 있다",
+   "ex": "She worked diligently and <b>had the guts</b> to go for what she wanted.",
+   "exKo": "그녀는 부지런히 일했고 원하는 것을 시도할 용기를 갖고 있었다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2253",
+   "word": "bring up",
+   "ph": "",
+   "pos": "숙",
+   "mean": "양육하다, 키우다",
+   "ex": "I am not going to <b>bring up</b> my child in this hole.",
+   "exKo": "난 이렇게 지저분한 곳에서 내 아이를 기르진 않을 거요.",
+   "derived": [],
+   "syn": [
+    [
+     "rear",
+     "양육하다"
+    ],
+    [
+     "foster",
+     "양육하다, 키우다"
+    ],
+    [
+     "raise",
+     "기르다, 양육하다"
+    ]
+   ]
+  },
+  {
+   "no": "2254",
+   "word": "do away with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 폐지하다, -을 제거하다",
+   "ex": "I don't wear the baffies anymore, but I can't <b>do away with</b> my shoes.",
+   "exKo": "나는 그 낡고 닳은 슬리퍼를 더는 신지 않지만 내 신발을 버릴 수 없다.",
+   "derived": [],
+   "syn": [
+    [
+     "abolish",
+     "폐지하다, 없애다"
+    ]
+   ]
+  },
+  {
+   "no": "2255",
+   "word": "abide by",
+   "ph": "",
+   "pos": "숙",
+   "mean": "지키다, 준수하다",
+   "ex": "The new Regional Governor said he would <b>abide by</b> the decision of the High Court to release the prisoner.",
+   "exKo": "신임 주지사는 수감자를 석방하라는 고등법원의 결정을 따르겠다고 말했다.",
+   "derived": [],
+   "syn": [
+    [
+     "comply with",
+     "준수하다"
+    ],
+    [
+     "accept",
+     "받아들이다, 받아 주다, 믿다"
+    ],
+    [
+     "adhere to",
+     "고수하다, 지키다"
+    ]
+   ]
+  },
+  {
+   "no": "2256",
+   "word": "hold off",
+   "ph": "",
+   "pos": "숙",
+   "mean": "연기하다, 미루다, 시작하지 않다",
+   "ex": "Because of the pandemic, the company had to <b>hold off</b> the plan to provide the workers with various training programs.",
+   "exKo": "전염병 때문에, 회사는 근로자들에게 다양한 훈련 프로그램을 제공하려는 계획을 연기해야만 했다.",
+   "derived": [],
+   "syn": [
+    [
+     "suspend",
+     "연기하다, 매달다"
+    ]
+   ]
+  },
+  {
+   "no": "2257",
+   "word": "with respect to",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에 관하여",
+   "ex": "The two groups were similar <b>with respect to</b> income and status.",
+   "exKo": "두 집단은 소득과 신분 면에 관해서 아주 유사했다.",
+   "derived": [],
+   "syn": [
+    [
+     "in terms of",
+     "-에 관하여, 면에서는"
+    ]
+   ]
+  },
+  {
+   "no": "2258",
+   "word": "refrain (from)",
+   "ph": "",
+   "pos": "숙",
+   "mean": "삼가다",
+   "ex": "He had to <b>refrain from</b> smoking because of his illness.",
+   "exKo": "그는 병 때문에 담배를 삼가야 했다.",
+   "derived": [],
+   "syn": [
+    [
+     "abstain from",
+     "삼가다"
+    ],
+    [
+     "avoid",
+     "피하다, 삼가다"
+    ]
+   ]
+  },
+  {
+   "no": "2259",
+   "word": "associate (with)",
+   "ph": "",
+   "pos": "숙",
+   "mean": "연관시키다, 연상하다, 어울리다",
+   "ex": "This part of the brain is <b>associated with</b> the ability to learn and balance.",
+   "exKo": "뇌의 이 부분은 학습과 균형 능력과 관련이 있다.",
+   "derived": [
+    [
+     "be associated with",
+     "-와 연관되다"
+    ],
+    [
+     "association",
+     "협회, 연계, 유대, 연관"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "2260",
+   "word": "in favor of",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에 찬성하여",
+   "ex": "I am <b>in favor of</b> your proposed changes.",
+   "exKo": "나는 당신이 제안한 변화들에 찬성한다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2261",
+   "word": "turn into",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-이 되다",
+   "ex": "Classical music is the kind we keep thinking will <b>turn into</b> a tune.",
+   "exKo": "클래식 음악은 우리가 계속해서 언젠가 한 가지 곡조가 될 것이라고 생각하는 음악이다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2262",
+   "word": "start over",
+   "ph": "",
+   "pos": "숙",
+   "mean": "다시 시작하다",
+   "ex": "After the failure of his first business, he decided to <b>start over</b> and launch a new venture.",
+   "exKo": "첫 번째 사업이 실패한 후, 그는 다시 시작하여 새로운 벤처를 시작하기로 결정했다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2263",
+   "word": "put up with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "참다, 견디다, 감수하다",
+   "ex": "At this company, we will not <b>put up with</b> such behavior.",
+   "exKo": "이 회사에서, 우리는 그런 행동을 견딜 수 없을 것이다.",
+   "derived": [
+    [
+     "come up with",
+     "고안하다, 제안하다"
+    ]
+   ],
+   "syn": [
+    [
+     "tolerate",
+     "참다, 견디다"
+    ],
+    [
+     "endure",
+     "견디다, 지속하다"
+    ],
+    [
+     "withstand",
+     "견디다, 이겨내다"
+    ]
+   ]
+  },
+  {
+   "no": "2264",
+   "word": "run out of",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-이 부족해지다",
+   "ex": "We've nearly <b>run out of</b> paper. Do you think there's enough for today?",
+   "exKo": "우리 종이가 다 떨어져 가는데, 오늘 쓸 만큼은 될 것 같니?",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2265",
+   "word": "hit the roof",
+   "ph": "",
+   "pos": "숙",
+   "mean": "화내다",
+   "ex": "When his parents found out about his failing grades, they <b>hit the roof</b>.",
+   "exKo": "그의 부모님이 그의 성적이 나빠졌다는 사실을 알게 되자, 그들은 화를 냈다.",
+   "derived": [],
+   "syn": [
+    [
+     "lose one's temper",
+     "화를 내다, 이성을 잃다"
+    ],
+    [
+     "see red",
+     "화를 내다"
+    ]
+   ]
+  },
+  {
+   "no": "2266",
+   "word": "brush up on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "복습하다",
+   "ex": "I need to <b>brush up on</b> my Spanish before my trip to Spain next month.",
+   "exKo": "다음 달 스페인 여행 전에 스페인어를 다시 공부해야 한다.",
+   "derived": [],
+   "syn": [
+    [
+     "review",
+     "복습하다"
+    ]
+   ]
+  },
+  {
+   "no": "2267",
+   "word": "hear out",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-의 말을 끝까지 들어주다, 알아듣다",
+   "ex": "I'm willing to <b>hear out</b> your concerns and suggestions before making a decision.",
+   "exKo": "결정하기 전에 당신의 우려와 제안을 들어보겠습니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2268",
+   "word": "stick up for",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 방어하다, 변호하다, 옹호하다",
+   "ex": "She taught her children to <b>stick up for</b> themselves at school.",
+   "exKo": "그녀는 자녀들에게 학교에서 스스로를 방어하라고 가르쳤다.",
+   "derived": [],
+   "syn": [
+    [
+     "protect",
+     "보호하다, 지키다"
+    ],
+    [
+     "defend",
+     "보호하다, 방어하다"
+    ]
+   ]
+  },
+  {
+   "no": "2269",
+   "word": "lay off",
+   "ph": "",
+   "pos": "숙",
+   "mean": "해고하다, 해고",
+   "ex": "It is very difficult for French companies to <b>lay off</b> or fire employees.",
+   "exKo": "프랑스 기업들이 종업원을 일시 또는 완전 해고한다는 것은 매우 어렵다.",
+   "derived": [],
+   "syn": [
+    [
+     "fire",
+     "해고하다"
+    ],
+    [
+     "let (A) go",
+     "해고하다, 자유롭게 해주다"
+    ],
+    [
+     "dismiss",
+     "해고하다, 기각하다"
+    ],
+    [
+     "discharge",
+     "해고하다, 이행하다"
+    ]
+   ]
+  },
+  {
+   "no": "2270",
+   "word": "fall on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "습격하다, 쓰러지다, -의 책임이다",
+   "ex": "Unfortunately, my mother slipped and <b>fell on</b> the slidewalk.",
+   "exKo": "유감스럽게도 어머니께서 눈이 얼어붙은 길 위에서 미끄러져 넘어지셨다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2271",
+   "word": "pick up",
+   "ph": "",
+   "pos": "숙",
+   "mean": "들어올리다, 회복하다, -을 데려오다, 사다",
+   "ex": "Sales have <b>picked up</b> 14% this year.",
+   "exKo": "매출이 올해 14%가 개선되었다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2272",
+   "word": "call for",
+   "ph": "",
+   "pos": "숙",
+   "mean": "요구하다, -을 필요로 하다",
+   "ex": "He didn't even have the intelligence to <b>call for</b> an ambulance.",
+   "exKo": "그는 구급차를 요구할 수 있는 지능조차 없었다.",
+   "derived": [],
+   "syn": [
+    [
+     "necessitate",
+     "필요로 하다"
+    ],
+    [
+     "exact",
+     "요구하다"
+    ],
+    [
+     "stipulate",
+     "규정하다, 요구하다"
+    ]
+   ]
+  },
+  {
+   "no": "2273",
+   "word": "turn down",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 거절하다, 거부하다",
+   "ex": "You can't just <b>turn down</b> offers of work like that.",
+   "exKo": "당신은 일자리 제의를 그렇게 그냥 거절해 버리면 안 돼. (해설: 제안서 등을 받고 접어서 버린다는 의미로 '거절하다'라는 뜻이 된다.)",
+   "derived": [],
+   "syn": [
+    [
+     "refuse",
+     "거부하다"
+    ],
+    [
+     "reject",
+     "거부하다"
+    ],
+    [
+     "decline",
+     "거절하다"
+    ]
+   ]
+  },
+  {
+   "no": "2274",
+   "word": "in conjunction with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-와 함께",
+   "ex": "Privacy as a social practice shapes individual behavior <b>in conjunction with</b> other social practices and is therefore central to social life.",
+   "exKo": "사회 관행으로서의 사생활은 다른 사회 관행과 함께 개인의 행동을 형성하고 따라서 사회 생활의 중심이 된다.",
+   "derived": [],
+   "syn": [
+    [
+     "along with",
+     "-와 함께"
+    ]
+   ]
+  },
+  {
+   "no": "2275",
+   "word": "in combination with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-와 결합하여",
+   "ex": "Nationwide, businesses came to dominate whole industries, either independently or <b>in combination with</b> others.",
+   "exKo": "전국에 걸쳐, 기업체들이 독자적으로 또는 다른 기업체들과 결합하여 전체 산업을 지배하게 되었다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2276",
+   "word": "in comparison with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-와 비교하여",
+   "ex": "Korea's union membership rate is lower <b>in comparison with</b> other advanced countries.",
+   "exKo": "한국의 노조 조직률은 다른 선진국과 비교해서 낮은 편이다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2277",
+   "word": "in case of",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-의 경우에, -한 때에는",
+   "ex": "It will also include what to do <b>in case of</b> an accident.",
+   "exKo": "그것은 또한 응급 상황이 발생할 경우 무엇을 해야 하는지를 포함할 것이다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2278",
+   "word": "line up",
+   "ph": "",
+   "pos": "숙",
+   "mean": "줄을 서다, 준비하다, 일치하다",
+   "ex": "When the bell rings, <b>line up</b> in the hallway without any fuss.",
+   "exKo": "벨이 울리면 조용히 복도에 나가 줄을 서십시오.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2279",
+   "word": "give out",
+   "ph": "",
+   "pos": "숙",
+   "mean": "공개하다, 나눠 주다, 발산하다",
+   "ex": "I can't <b>give out</b> the personal information of our customers.",
+   "exKo": "저희 고객들의 신상 정보를 공개할 수는 없습니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2280",
+   "word": "break into",
+   "ph": "",
+   "pos": "숙",
+   "mean": "침입하다",
+   "ex": "They dug tunnels under two different fences to <b>break into</b> the park.",
+   "exKo": "그 동물들은 두 개의 울타리 밑에 터널을 파서 공원으로 침입했다.",
+   "derived": [],
+   "syn": [
+    [
+     "penetrate",
+     "침투하다, 진입하다"
+    ]
+   ]
+  },
+  {
+   "no": "2281",
+   "word": "touch off",
+   "ph": "",
+   "pos": "숙",
+   "mean": "야기하다, 촉발하다",
+   "ex": "The cruel sights <b>touched off</b> thoughts that otherwise wouldn't have entered her mind.",
+   "exKo": "그 잔인한 광경은 그렇지 않았다면 그녀의 마음속에 들어오지 않았을 생각을 불러일으켰다.",
+   "derived": [],
+   "syn": [
+    [
+     "trigger",
+     "촉발하다, 야기하다"
+    ]
+   ]
+  },
+  {
+   "no": "2282",
+   "word": "stand out",
+   "ph": "",
+   "pos": "숙",
+   "mean": "두드러지다",
+   "ex": "Human language <b>stands out</b> from the decidedly restricted vocalizations of monkeys and apes.",
+   "exKo": "인간의 언어는 원숭이와 유인원의 제한된 발성에 비해 명확하게 두드러진다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2283",
+   "word": "give rise to",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 일으키다, 초래하다",
+   "ex": "This event may <b>give rise to</b> serious trouble.",
+   "exKo": "이번 사건이 심각한 문제를 야기할지도 모른다.",
+   "derived": [],
+   "syn": [
+    [
+     "generate",
+     "낳다; 일으키다"
+    ],
+    [
+     "effect",
+     "초래하다; 결과, 효과"
+    ],
+    [
+     "cause",
+     "초래하다"
+    ],
+    [
+     "lead to",
+     "초래하다"
+    ],
+    [
+     "bring about",
+     "초래하다"
+    ]
+   ]
+  },
+  {
+   "no": "2284",
+   "word": "make up for",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 보충하다, 보상하다",
+   "ex": "She tried to <b>make up for</b> her shabby treatment of him.",
+   "exKo": "그녀는 그를 초라하게 대한 것을 보상해 주려고 했다.",
+   "derived": [
+    [
+     "make up to",
+     "아첨하다 (= flatter)"
+    ],
+    [
+     "make up with",
+     "화해하다"
+    ]
+   ],
+   "syn": [
+    [
+     "compensate for",
+     "-을 보상하다, 보충하다"
+    ]
+   ]
+  },
+  {
+   "no": "2285",
+   "word": "keep in contact with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-와 접촉을 유지하다",
+   "ex": "Even though they live in different countries, they have <b>kept in contact with</b> each other through regular video calls and emails.",
+   "exKo": "서로 다른 국가에 살지만, 그들은 정기적인 영상 통화와 이메일을 통해 서로 연락을 유지했다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2286",
+   "word": "make a case for",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 옹호하다",
+   "ex": "Her husband <b>made a case for</b> staying at home on weekends.",
+   "exKo": "그녀의 남편은 주말에 집에 머무는 것을 옹호했다.",
+   "derived": [],
+   "syn": [
+    [
+     "argue for",
+     "-를 주장하다"
+    ],
+    [
+     "advocate",
+     "옹호하다"
+    ],
+    [
+     "support",
+     "지지하다"
+    ]
+   ]
+  },
+  {
+   "no": "2287",
+   "word": "inside out",
+   "ph": "",
+   "pos": "숙",
+   "mean": "철저하게, (안팎을) 뒤집어",
+   "ex": "He's the best person to tell you how to get there because he knows the city <b>inside out</b>.",
+   "exKo": "그는 도시를 속속들이(완전하게) 알고 있기 때문에 그곳에 어떻게 가는지 말해줄 수 있는 가장 좋은 사람이다.",
+   "derived": [],
+   "syn": [
+    [
+     "thoroughly",
+     "철저하게, 완벽하게"
+    ]
+   ]
+  },
+  {
+   "no": "2288",
+   "word": "pay tribute to",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에게 경의를 표하다, 찬사를 보내다",
+   "ex": "All along the route were thousands of homespun attempts to <b>pay tribute to</b> the team, including messages etched in cardboard, snow and construction paper.",
+   "exKo": "그 길 내내 판지, 눈, 건설용지에 새겨진 메시지들을 포함하여 그 팀을 추모하기 위한 수천 개의 소박한 시도들이 있었다.",
+   "derived": [],
+   "syn": [
+    [
+     "honor",
+     "경의를 표하다, 기념하다"
+    ],
+    [
+     "homage",
+     "존경, 경의, 경의를 표하다"
+    ]
+   ]
+  },
+  {
+   "no": "2289",
+   "word": "(be) engrossed in",
+   "ph": "",
+   "pos": "숙",
+   "mean": "몰두하다, 열중하다",
+   "ex": "Time does seem to slow to a trickle during a boring afternoon lecture and race when the brain <b>is engrossed in</b> something highly entertaining.",
+   "exKo": "시간은 지루한 오후 강의 중에 천천히 흘러가고 뇌가 매우 재미있는 것에 몰두할 때 질주하는 것처럼 보인다.",
+   "derived": [],
+   "syn": [
+    [
+     "be preoccupied with",
+     "몰두하다"
+    ],
+    [
+     "be absorbed in",
+     "-에 몰두하다"
+    ],
+    [
+     "be immersed in",
+     "-에 빠지다"
+    ]
+   ]
+  },
+  {
+   "no": "2290",
+   "word": "let off",
+   "ph": "",
+   "pos": "숙",
+   "mean": "발사하다, 가벼운 벌만 주다, (책임을) 면해주다",
+   "ex": "The astronauts eagerly awaited the moment when mission control would <b>let off</b> the rocket into space.",
+   "exKo": "우주 비행사들은 임무 통제로 로켓을 발사하는 순간을 간절히 기다렸다.",
+   "derived": [],
+   "syn": [
+    [
+     "excuse",
+     "용서하다, 핑계"
+    ],
+    [
+     "pardon",
+     "용서하다"
+    ],
+    [
+     "forgive",
+     "용서하다"
+    ]
+   ]
+  },
+  {
+   "no": "2291",
+   "word": "keep abreast of (with)",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-와 보조를 맞추다, 소식을 계속 접하다",
+   "ex": "You won't survive in business unless you <b>keep abreast of</b> trends.",
+   "exKo": "트렌드를 따라가지 못하면 업계에서 살아남을 수 없다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2292",
+   "word": "cope (with)",
+   "ph": "",
+   "pos": "숙",
+   "mean": "대처하다, 맞서다, 처리하다",
+   "ex": "Positive thinking helps us <b>cope with</b> them more wisely and calmly.",
+   "exKo": "긍정적인 생각은 우리가 겪는 문제들을 더욱 현명하고 침착하게 대처하도록 해줍니다.",
+   "derived": [],
+   "syn": [
+    [
+     "handle",
+     "처리하다, 다루다, 손잡이"
+    ],
+    [
+     "deal with",
+     "다루다, 해결하다"
+    ]
+   ]
+  },
+  {
+   "no": "2293",
+   "word": "abound (in)",
+   "ph": "",
+   "pos": "숙",
+   "mean": "아주 많다, 풍부하다",
+   "ex": "In Saudi Arabia, oil <b>abounds</b> but water is scarce.",
+   "exKo": "사우디아라비아에서는 기름은 풍부하지만 물은 부족하다.",
+   "derived": [
+    [
+     "be abundant in",
+     "-이 풍부하다"
+    ]
+   ],
+   "syn": [
+    [
+     "be rich in",
+     "-이 풍부하다"
+    ],
+    [
+     "be plentiful in",
+     "-가 풍부하다"
+    ]
+   ]
+  },
+  {
+   "no": "2294",
+   "word": "keep away from",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 피하다, 가까이 하지 않다",
+   "ex": "It is also important to <b>keep away from</b> cars while walking.",
+   "exKo": "걸을 때 차에서 멀리 떨어져 걷는 것도 중요합니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2295",
+   "word": "let on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "누설하다, 고자질하다",
+   "ex": "He knew the truth but he didn't <b>let on</b>.",
+   "exKo": "그는 그 사실을 알았다. 그러나 그는 누설하지 않았다.",
+   "derived": [],
+   "syn": [
+    [
+     "reveal",
+     "누설하다, 드러내다"
+    ],
+    [
+     "divulge",
+     "누설하다"
+    ],
+    [
+     "lay bare",
+     "(비밀 등을) 발가벗기다"
+    ]
+   ]
+  },
+  {
+   "no": "2296",
+   "word": "(be) preoccupied with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에 집착하는, 사로잡힌",
+   "ex": "We <b>are</b> too <b>preoccupied with</b> our phones to enjoy the dining experience.",
+   "exKo": "우리는 전화기에 너무나 사로잡혀 있어서 식사를 즐길 수 없습니다.",
+   "derived": [],
+   "syn": [
+    [
+     "be engrossed in",
+     "-에 몰두한"
+    ]
+   ]
+  },
+  {
+   "no": "2297",
+   "word": "let up",
+   "ph": "",
+   "pos": "숙",
+   "mean": "약해지다, 느슨해지다",
+   "ex": "The strong winds finally <b>let up</b>, allowing us to go outside safely.",
+   "exKo": "강한 바람이 마침내 약해졌고 우리가 안전하게 밖으로 나갈 수 있게 되었다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2298",
+   "word": "let down",
+   "ph": "",
+   "pos": "숙",
+   "mean": "실망시키다, 배반하다, 낮추다",
+   "ex": "You really <b>let</b> me <b>down</b> when you didn't keep our appointment.",
+   "exKo": "네가 우리의 약속을 지키지 않았을 때 너는 나를 정말 실망시킨다.",
+   "derived": [],
+   "syn": [
+    [
+     "disappoint",
+     "실망시키다"
+    ],
+    [
+     "depress",
+     "실망시키다"
+    ]
+   ]
+  },
+  {
+   "no": "2299",
+   "word": "account for",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 설명하다, 차지하다",
+   "ex": "We have to <b>account for</b> every penny we spend on business trips.",
+   "exKo": "우리는 출장에서 쓰는 돈은 단 한 푼이라도 지출 내역을 설명해야 한다.",
+   "derived": [
+    [
+     "account",
+     "계좌, 장부, 설명, 계정"
+    ]
+   ],
+   "syn": [
+    [
+     "explain",
+     "설명하다, 해명하다"
+    ],
+    [
+     "illuminate",
+     "해명하다, 명백히 하다"
+    ],
+    [
+     "elucidate",
+     "해명·설명하다"
+    ],
+    [
+     "expound",
+     "상세히 설명하다"
+    ],
+    [
+     "explicate",
+     "설명하다"
+    ],
+    [
+     "occupy",
+     "차지하다"
+    ]
+   ]
+  },
+  {
+   "no": "2300",
+   "word": "adhere to",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 고수하다, 충실히 지키다",
+   "ex": "I will <b>adhere to</b> this opinion until proof that I am wrong is presented.",
+   "exKo": "내가 틀렸다는 증거가 제시될 때까지 나는 이 의견을 고수하겠다.",
+   "derived": [],
+   "syn": [
+    [
+     "abide by",
+     "지키다, 준수하다"
+    ],
+    [
+     "stick to",
+     "고수하다"
+    ]
+   ]
+  }
+ ]
+}
