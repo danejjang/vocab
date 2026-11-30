@@ -1,0 +1,917 @@
+{
+ "day": "DAY 48",
+ "words": [
+  {
+   "no": "2351",
+   "word": "drop in",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 우연히 방문하다, 들르다(at+장소, on+사람)",
+   "ex": "I thought I'd <b>drop in</b> on you while I was passing.",
+   "exKo": "지나는 길에 당신께 들러야지 하고 생각했어요.",
+   "derived": [],
+   "syn": [
+    [
+     "call on",
+     "방문하다, 부탁하다"
+    ],
+    [
+     "visit",
+     "방문하다"
+    ],
+    [
+     "drop by",
+     "잠깐 들르다"
+    ],
+    [
+     "stop by",
+     "잠깐 들르다"
+    ]
+   ]
+  },
+  {
+   "no": "2352",
+   "word": "dwell on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "곰곰이 생각하다, 상세히 말하다",
+   "ex": "So you made a mistake, but there's no need to <b>dwell on</b> it.",
+   "exKo": "그래 네가 실수를 했어. 하지만 그걸 곱씹을 필요는 없어.",
+   "derived": [
+    [
+     "dwell",
+     "살다, 거주하다, 곱씹다"
+    ]
+   ],
+   "syn": [
+    [
+     "ponder",
+     "숙고하다"
+    ],
+    [
+     "contemplate",
+     "숙고하다, 신중히 생각하다"
+    ],
+    [
+     "deliberate",
+     "숙고하다, 심사숙고하다"
+    ],
+    [
+     "mull over",
+     "심사숙고하다"
+    ],
+    [
+     "pore over",
+     "심사숙고하다"
+    ]
+   ]
+  },
+  {
+   "no": "2353",
+   "word": "draw up",
+   "ph": "",
+   "pos": "숙",
+   "mean": "(문서를) 작성하다, (차량이) 다가와서 서다",
+   "ex": "In compliance with frequent uprisings or conflicts, France and Germany had to <b>draw up</b> written constitutions.",
+   "exKo": "잦은 반란과 분쟁에 따라, 프랑스와 독일은 성문법을 작성해야만 했다.",
+   "derived": [
+    [
+     "draw",
+     "그리다, 끌다, 무승부, 제비뽑기(lucky draw)"
+    ]
+   ],
+   "syn": [
+    [
+     "fill in",
+     "작성하다, 때우다"
+    ],
+    [
+     "fill out",
+     "작성하다"
+    ]
+   ]
+  },
+  {
+   "no": "2354",
+   "word": "originate (in/from)",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-로부터 나오다",
+   "ex": "The cards that are popular today <b>originated</b> in France around 1480.",
+   "exKo": "오늘날 인기 있는 카드는 1480년쯤 프랑스에서 유래했다.",
+   "derived": [],
+   "syn": [
+    [
+     "come from",
+     "-로부터 오다, 출신이다"
+    ]
+   ]
+  },
+  {
+   "no": "2355",
+   "word": "eat one's words",
+   "ph": "",
+   "pos": "숙",
+   "mean": "앞서 한 말을 취소하다, 식언하다",
+   "ex": "If that's a genuine Monet, I'll <b>eat my words</b>.",
+   "exKo": "저것이 모네의 진품이라면 말 취소할게.",
+   "derived": [
+    [
+     "keep one's words",
+     "앞서 한 말을 지키다, 약속을 지키다"
+    ]
+   ],
+   "syn": [
+    [
+     "withdraw one's remarks",
+     "앞선 발언을 취소하다"
+    ],
+    [
+     "break one's words",
+     "약속을 어기다, 일구이언하다"
+    ]
+   ]
+  },
+  {
+   "no": "2356",
+   "word": "embark on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "시작하다, 탑승하다",
+   "ex": "Last spring biochemist Shannon W. Lucid <b>embarked on</b> a mission of profound historical significance.",
+   "exKo": "지난 봄 생화학자 섀넌 W. 루시드는 심오한 역사적 중요성을 가지는 임무를 시작했다.",
+   "derived": [
+    [
+     "bark",
+     "① '개가' 짖다 ② 나무껍질 ③ 배"
+    ],
+    [
+     "↔ disembark",
+     "(반의어) 내리다, 하선하다"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "2357",
+   "word": "every walk of life",
+   "ph": "",
+   "pos": "숙",
+   "mean": "모든 계층의 사람들",
+   "ex": "Role models for what one \"ought to do\" are important determining behavior in <b>every walk of life</b>.",
+   "exKo": "무엇을 \"해야만 하는가\"에 대한 역할 모델은 모든 계층의 사람들의 행동을 결정하는 데 중요하다. (해설: 신발이나 사람의 걸음걸이가 사람의 \"신분\", \"계층\"을 상징한다. 따라서 모든 계층의 사람들을 뜻한다.) (참고: be in one's shoes -의 입장이 되다)",
+   "derived": [],
+   "syn": [
+    [
+     "all walks of life",
+     "사회 각계 계층"
+    ]
+   ]
+  },
+  {
+   "no": "2358",
+   "word": "fall victim to",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-의 희생이 되다",
+   "ex": "Stereotypes can make things easier, but they are not always accurate and can be a difficult thing to overcome for those who <b>fall victim to</b> them.",
+   "exKo": "고정관념은 세상을 이해하기 쉽게 하지만 항상 정확한 것은 아니며 고정관념의 희생자가 되는 사람들에게는 극복하기 어려운 것일 수 있다. (해설: victim(희생자)과 fall(떨어지다)이 합쳐져 '희생자로 전락하다'는 의미.)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2359",
+   "word": "fall back on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에 의지하다",
+   "ex": "I have a little money in the bank to <b>fall back on</b>.",
+   "exKo": "나는 은행에 의지할 돈이 좀 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "depend on",
+     "의존하다, 달렸다"
+    ],
+    [
+     "rely on",
+     "기대다, 의존하다"
+    ],
+    [
+     "count on",
+     "기대하다"
+    ],
+    [
+     "look to",
+     "기대다, 의지하다"
+    ],
+    [
+     "turn to",
+     "의지하다"
+    ],
+    [
+     "resort to",
+     "의존하다"
+    ]
+   ]
+  },
+  {
+   "no": "2360",
+   "word": "fall short of",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에 미달하다, 못 미치다",
+   "ex": "The annual turnover seems to <b>fall short of</b> our expectation this year.",
+   "exKo": "금년엔 연간 매출이 우리 기대에 못 미칠 것 같다.",
+   "derived": [
+    [
+     "short",
+     "짧은, (키가) 작은, 부족한"
+    ],
+    [
+     "shortly",
+     "곧, 이윽고"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "2361",
+   "word": "find fault with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-의 흠을 찾다, 비난하다",
+   "ex": "Whenever he gets a chance, he would <b>find fault with</b> me.",
+   "exKo": "그는 걸핏하면 내 흠을 본다.",
+   "derived": [],
+   "syn": [
+    [
+     "calumniate",
+     "비방·중상하다"
+    ],
+    [
+     "call names",
+     "욕하다, 험담하다"
+    ],
+    [
+     "criticize",
+     "비난하다, 비판하다"
+    ]
+   ]
+  },
+  {
+   "no": "2362",
+   "word": "for good (and all)",
+   "ph": "",
+   "pos": "숙",
+   "mean": "영원히",
+   "ex": "This time she's leaving <b>for good</b>.",
+   "exKo": "이번에는 그녀가 영원히 떠난다.",
+   "derived": [],
+   "syn": [
+    [
+     "eternally",
+     "영원히"
+    ]
+   ]
+  },
+  {
+   "no": "2363",
+   "word": "for nothing",
+   "ph": "",
+   "pos": "숙",
+   "mean": "공짜로, 거저",
+   "ex": "She's always trying to get something <b>for nothing</b>.",
+   "exKo": "그녀는 맨날 뭘 거저 먹으려 들어.",
+   "derived": [],
+   "syn": [
+    [
+     "free of charge",
+     "공짜의, 무료로"
+    ]
+   ]
+  },
+  {
+   "no": "2364",
+   "word": "from hand to mouth",
+   "ph": "",
+   "pos": "숙",
+   "mean": "하루 벌어 하루 사는",
+   "ex": "We lived <b>from hand to mouth</b> during the war. Things were very difficult.",
+   "exKo": "전쟁 중 우리는 겨우 하루살이 하며 목숨을 부지했다. 상황은 아주 심각했다. (해설: '손에서 바로 입으로'라는 의미로, 버는 족족 입에 가져가야만 하는 현실을 가리키는 말이다.)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2365",
+   "word": "fill one's shoes",
+   "ph": "",
+   "pos": "숙",
+   "mean": "대신하다",
+   "ex": "You'll never be able to <b>fill your mother's shoes</b>.",
+   "exKo": "너는 결코 너의 어머니를 대신할 수 없다. (참고: be in (A)'s shoes ~의 입장이 되다)",
+   "derived": [],
+   "syn": [
+    [
+     "substitute for",
+     "-을 대신하게 되다"
+    ]
+   ]
+  },
+  {
+   "no": "2366",
+   "word": "fill out",
+   "ph": "",
+   "pos": "숙",
+   "mean": "작성하다, (서류) 기입하다",
+   "ex": "Every place he went he had to <b>fill out</b> an application form before they would interview him.",
+   "exKo": "그가 갔던 모든 곳에서 사람들이 그를 면접하기에 전에 지원서를 작성해야만 했다.",
+   "derived": [],
+   "syn": [
+    [
+     "fill in",
+     "작성하다, 기입하다"
+    ]
+   ]
+  },
+  {
+   "no": "2367",
+   "word": "from top to toe",
+   "ph": "",
+   "pos": "숙",
+   "mean": "철저히, 완전히",
+   "ex": "He was dressed in green <b>from top to toe</b>.",
+   "exKo": "그는 완전히 녹색으로 차려 입었다. (해설: '머리부터 발끝까지 전부'의 의미이다.)",
+   "derived": [],
+   "syn": [
+    [
+     "every inch",
+     "완전히"
+    ]
+   ]
+  },
+  {
+   "no": "2368",
+   "word": "get by",
+   "ph": "",
+   "pos": "숙",
+   "mean": "지나가다, 그럭저럭 잘 헤어나다",
+   "ex": "Despite the challenging circumstances, she always manages to <b>get by</b> with a positive attitude and determination.",
+   "exKo": "어려운 상황에도 불구하고, 그녀는 항상 긍정적인 태도와 결의로 어려움을 잘 헤쳐나갔다.",
+   "derived": [],
+   "syn": [
+    [
+     "manage",
+     "(어떻게든) 해내다, 관리하다"
+    ]
+   ]
+  },
+  {
+   "no": "2369",
+   "word": "get rid of",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 제거하다, 삭제하다",
+   "ex": "His colleagues, meanwhile, were busily scheming to <b>get rid of</b> him.",
+   "exKo": "한편 그의 동료들은 부지런히 그를 제거할 책략을 꾸미고 있었다.",
+   "derived": [
+    [
+     "rid (A) of (B)",
+     "(A)에게서 (B)를 제거하다"
+    ]
+   ],
+   "syn": [
+    [
+     "eliminate",
+     "없애다, 제거하다"
+    ],
+    [
+     "remove",
+     "제거하다"
+    ]
+   ]
+  },
+  {
+   "no": "2370",
+   "word": "give birth to",
+   "ph": "",
+   "pos": "숙",
+   "mean": "출산하다, -을 낳다",
+   "ex": "Officials hope that the eight-year-old pair will <b>give birth to</b> cubs soon.",
+   "exKo": "관계자들은 이 여덟 살짜리 판다 한 쌍이 곧 새끼들을 낳기를 바라고 있답니다.",
+   "derived": [],
+   "syn": [
+    [
+     "be delivered of",
+     "낳다"
+    ]
+   ]
+  },
+  {
+   "no": "2371",
+   "word": "give in",
+   "ph": "",
+   "pos": "숙",
+   "mean": "굴복하다, 항복하다",
+   "ex": "He refused to <b>give in</b> to bullying and threats.",
+   "exKo": "그는 협박과 괴롭힘에 굴복하지 않았다.",
+   "derived": [],
+   "syn": [
+    [
+     "yield",
+     "굴복하다[to]; 산출하다"
+    ],
+    [
+     "submit",
+     "복종·굴복하다[to]; 제출하다"
+    ],
+    [
+     "capitulate",
+     "항복하다"
+    ],
+    [
+     "succumb",
+     "굴복하다"
+    ],
+    [
+     "surrender",
+     "항복하다"
+    ]
+   ]
+  },
+  {
+   "no": "2372",
+   "word": "participate (in)",
+   "ph": "",
+   "pos": "숙",
+   "mean": "참여하다",
+   "ex": "He also wants to motivate others to <b>participate in</b> blood donation.",
+   "exKo": "그는 또한 다른 사람들이 헌혈에 참여하기를 원합니다.",
+   "derived": [],
+   "syn": [
+    [
+     "take part in",
+     "참여하다, 가입하다"
+    ],
+    [
+     "partake",
+     "참가하다, 참여하다"
+    ]
+   ]
+  },
+  {
+   "no": "2373",
+   "word": "give the cold shoulder",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에게 쌀쌀하게 대하다",
+   "ex": "After that incident my boss seems to <b>give</b> me <b>the cold shoulder</b>.",
+   "exKo": "그 사건 이후로 상사가 나를 차갑게 대하는 것 같다. (해설: 손님을 접대할 때 가장 살이 없는 부위인 \"어깨고기\"를 차게 대접해준다는 의미로 \"냉대하다\"의 의미가 된다.)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2374",
+   "word": "go through",
+   "ph": "",
+   "pos": "숙",
+   "mean": "겪다, 경험하다, 지나가다",
+   "ex": "Most teenagers <b>go through</b> a period of rebelling.",
+   "exKo": "대부분의 십대들이 반항기를 거친다.",
+   "derived": [],
+   "syn": [
+    [
+     "undergo",
+     "겪다, 진행하다, -을 견디다"
+    ],
+    [
+     "experience",
+     "경험하다"
+    ]
+   ]
+  },
+  {
+   "no": "2375",
+   "word": "gear up",
+   "ph": "",
+   "pos": "숙",
+   "mean": "준비하다",
+   "ex": "Despite a string of primary losses, Jesse Jackson is <b>gearing up</b> for a last stand in California.",
+   "exKo": "예비선거에서의 연속적인 패배에도 불구하고, 제시 잭슨은 캘리포니아에서 있을 마지막 방어전을 위해 준비를 하고 있다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2376",
+   "word": "go out of business",
+   "ph": "",
+   "pos": "숙",
+   "mean": "파산하다",
+   "ex": "Before the time of our coming to the city, they had <b>gone out of business</b>.",
+   "exKo": "우리가 이 도시에 오기 전에 그들은 이미 망했다.",
+   "derived": [],
+   "syn": [
+    [
+     "go bankrupt",
+     "파산하다"
+    ],
+    [
+     "go into bankruptcy",
+     "파산하다"
+    ],
+    [
+     "go broke",
+     "파산하다"
+    ]
+   ]
+  },
+  {
+   "no": "2377",
+   "word": "give way to",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-에 굴복하다, 항복하다",
+   "ex": "Don't <b>give way to</b> despair though things went against you.",
+   "exKo": "당신에게 불리한 상황이 닥쳐도 절망에 굴복하지 마라.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2378",
+   "word": "get the axe",
+   "ph": "",
+   "pos": "숙",
+   "mean": "해고당하다",
+   "ex": "I <b>got the axe</b> from my job the end of February.",
+   "exKo": "나는 2월 말에 해고됐다. (해설: \"도끼질 당하다\"(=잘리다)라는 뜻이므로 \"해고 당하다\"의 의미.) (참고: '해고하다' 동사: fire, dismiss, discharge, let (A) go)",
+   "derived": [],
+   "syn": [
+    [
+     "get the pink slip",
+     "해고당하다"
+    ],
+    [
+     "be fired",
+     "해고당하다"
+    ]
+   ]
+  },
+  {
+   "no": "2379",
+   "word": "get the hang of",
+   "ph": "",
+   "pos": "숙",
+   "mean": "요령을 터득하다, 파악하다",
+   "ex": "Once you have <b>got the hang of</b> it, you'll be alright.",
+   "exKo": "일단 네가 그것에 대한 요령을 터득하면 괜찮을 것이다.",
+   "derived": [],
+   "syn": [
+    [
+     "get accustomed with",
+     "-에 익숙해지다"
+    ],
+    [
+     "know the rope (of)",
+     "요령을 파악하다"
+    ]
+   ]
+  },
+  {
+   "no": "2380",
+   "word": "get even with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "보복하다, -와 동점이 되다",
+   "ex": "I'll <b>get even with</b> Jimmy for cheating me.",
+   "exKo": "나는 나를 속인 것에 대하여 지미에게 보복할 것이다.",
+   "derived": [],
+   "syn": [
+    [
+     "revenge",
+     "보복하다"
+    ],
+    [
+     "retaliate",
+     "보복하다, 복수하다"
+    ]
+   ]
+  },
+  {
+   "no": "2381",
+   "word": "give off",
+   "ph": "",
+   "pos": "숙",
+   "mean": "(냄새 등을) 내다, 방출하다",
+   "ex": "The automobile's exhaust system <b>gave off</b> foul-smelling fumes.",
+   "exKo": "자동차 배기장치는 불쾌한 냄새나는 연기를 내보냈다.",
+   "derived": [],
+   "syn": [
+    [
+     "emit",
+     "내다, 내뿜다"
+    ],
+    [
+     "give forth",
+     "내뿜다, 방출하다"
+    ]
+   ]
+  },
+  {
+   "no": "2382",
+   "word": "go back on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "약속을 어기다",
+   "ex": "You should never <b>go back on</b> your promise to a child.",
+   "exKo": "당신은 어린아이에게 한 약속을 어기지 말아야 한다.",
+   "derived": [
+    [
+     "keep one's words",
+     "약속을 지키다"
+    ]
+   ],
+   "syn": [
+    [
+     "break one's promise",
+     "약속을 어기다"
+    ],
+    [
+     "eat one's words",
+     "약속을 어기다"
+    ]
+   ]
+  },
+  {
+   "no": "2383",
+   "word": "hand in",
+   "ph": "",
+   "pos": "숙",
+   "mean": "제출하다",
+   "ex": "Time's up. Stop writing and <b>hand in</b> your papers.",
+   "exKo": "시간 다 됐어요. 쓰기를 멈추고 시험지를 제출하세요.",
+   "derived": [],
+   "syn": [
+    [
+     "submit",
+     "제출하다, 제시하다"
+    ],
+    [
+     "turn in",
+     "제출하다"
+    ]
+   ]
+  },
+  {
+   "no": "2384",
+   "word": "have to do with",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-와 관계가 있다",
+   "ex": "What does this <b>have to do with</b> whether we're going to be able to sell our line of waterproof cosmetics?",
+   "exKo": "이 수치가 우리가 방수 화장품을 판매할 수 있는지의 여부와 무슨 관계가 있습니까?",
+   "derived": [
+    [
+     "have nothing to do with",
+     "-와 연관 없다"
+    ],
+    [
+     "have much to do with",
+     "-와 연관이 많다"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "2385",
+   "word": "hit on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "우연히 생각나다(만나다), 떠오르다",
+   "ex": "While he was driving, he <b>hit on</b> a new idea.",
+   "exKo": "그가 운전을 하는 동안 새로운 아이디어가 떠올랐다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2386",
+   "word": "hold good",
+   "ph": "",
+   "pos": "숙",
+   "mean": "유효하다",
+   "ex": "Does your offer still <b>hold good</b>?",
+   "exKo": "당신의 제안은 아직 유효한가요?",
+   "derived": [],
+   "syn": [
+    [
+     "valid",
+     "유효한, 타당한"
+    ],
+    [
+     "hold true",
+     "유효하다, 들어맞다"
+    ]
+   ]
+  },
+  {
+   "no": "2387",
+   "word": "hang on",
+   "ph": "",
+   "pos": "숙",
+   "mean": "매달리다, (전화를 끊지 않고) 기다리다",
+   "ex": "I must have <b>hung on</b> for ten minutes before the telephone operator put me through.",
+   "exKo": "나는 교환원이 나를 연결시켜주기 전에 10분 동안 기다리고 있었음이 틀림없다. (해설: 전치사 on은 '계속'의 뜻을 가진다.)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2388",
+   "word": "jump on the bandwagon",
+   "ph": "",
+   "pos": "숙",
+   "mean": "시류에 편승하다",
+   "ex": "He didn't <b>jump on the bandwagon</b> and remained firm in his conviction.",
+   "exKo": "그는 시류에 편승하지 않고 자신의 소신을 지켰다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2389",
+   "word": "hold water",
+   "ph": "",
+   "pos": "숙",
+   "mean": "이치에 맞다, 타당하다",
+   "ex": "In most cases the notion that a new car will free its owner of auto headache will not <b>hold water</b>.",
+   "exKo": "대부분의 경우 새 차가 그 소유자에게서 자동차로 인한 두통을 없애줄 수 있다는 생각은 이치에 맞지 않을 것이다. (해설: 물이 샐 틈이 없다는 말, 즉 논리적으로 타당하고 틀린 점이 없다는 것을 의미한다.)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2390",
+   "word": "have a soft spot for",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-를 좋아하다, -에게 약점 잡히다",
+   "ex": "He <b>has a soft spot for</b> the Romantic composers, especially Schumann.",
+   "exKo": "그는 낭만주의 작곡가들, 특히 슈만을 좋아한다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2391",
+   "word": "in behalf of",
+   "ph": "",
+   "pos": "숙",
+   "mean": "-을 위하여, -를 대신하여",
+   "ex": "We collected money <b>in behalf of</b> the homeless.",
+   "exKo": "우리는 노숙자들을 위해 모금을 했다.",
+   "derived": [
+    [
+     "on behalf of",
+     "-를 대표하여, 대신하여"
+    ],
+    [
+     "in place of",
+     "-을 대신해서, 대신에"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "2392",
+   "word": "hit the ceiling[roof]",
+   "ph": "",
+   "pos": "숙",
+   "mean": "화내다",
+   "ex": "My employer <b>hit the ceiling</b> when I was late for work the second time in a week.",
+   "exKo": "나의 사장은 내가 한 주에 두 번씩이나 직장에 늦었을 때 화를 냈다.",
+   "derived": [],
+   "syn": [
+    [
+     "blow one's top",
+     "화내다"
+    ],
+    [
+     "fly off the handle",
+     "화내다"
+    ]
+   ]
+  },
+  {
+   "no": "2393",
+   "word": "hot air",
+   "ph": "",
+   "pos": "숙",
+   "mean": "허풍",
+   "ex": "The man is just full of <b>hot air</b> and self regard.",
+   "exKo": "그 남자는 그저 허풍과 자만심에 가득 차 있다. (해설: 열기구에 뜨거운 열을 넣으면 윗부분이 빵빵해지는 것으로부터 유래된 표현으로, '허풍, 과장'의 뜻이다.)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2394",
+   "word": "how come",
+   "ph": "",
+   "pos": "숙",
+   "mean": "왜, 어째서",
+   "ex": "If she spent five years in Paris, <b>how come</b> her French is so bad?",
+   "exKo": "그녀가 파리에서 5년을 지냈다면 어째서 그녀의 프랑스어가 그렇게 형편없지?",
+   "derived": [],
+   "syn": [
+    [
+     "why",
+     "왜"
+    ]
+   ]
+  },
+  {
+   "no": "2395",
+   "word": "in a nutshell",
+   "ph": "",
+   "pos": "숙",
+   "mean": "아주 간결하게, 단 한마디로",
+   "ex": "<b>In a nutshell</b>, you are asking the wrong person the question.",
+   "exKo": "간단히 말해서, 너는 엉뚱한 사람에게 그 질문을 하고 있는 것이다.",
+   "derived": [],
+   "syn": [
+    [
+     "in brief",
+     "간단히 말해서"
+    ],
+    [
+     "simply put",
+     "간단히 말해서"
+    ]
+   ]
+  },
+  {
+   "no": "2396",
+   "word": "in advance",
+   "ph": "",
+   "pos": "숙",
+   "mean": "미리, 사전에",
+   "ex": "You have to fix visits up <b>in advance</b> with the museum.",
+   "exKo": "박물관측과 견학을 미리 주선해야 해요.",
+   "derived": [],
+   "syn": [
+    [
+     "beforehand",
+     "사전에, 미리"
+    ]
+   ]
+  },
+  {
+   "no": "2397",
+   "word": "in itself",
+   "ph": "",
+   "pos": "숙",
+   "mean": "그 자체로는",
+   "ex": "<b>In itself</b>, it's not a difficult problem to solve.",
+   "exKo": "그것이 본질적으로 해결하기 어려운 문제는 아니다. (참고: by oneself 홀로, 외로이 / for oneself 혼자 힘으로 / between ourselves 우리끼리 얘긴데)",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2398",
+   "word": "hit it off",
+   "ph": "",
+   "pos": "숙",
+   "mean": "잘 타협하다, 사이좋게 지내다",
+   "ex": "Obviously, I haven't exactly <b>hit it off</b> with this judge.",
+   "exKo": "분명히 말하는데, 난 이 배심원이랑은 그렇게 잘 타협하지는 않았어.",
+   "derived": [],
+   "syn": [
+    [
+     "get along well (with)",
+     "사이좋게 지내다"
+    ]
+   ]
+  },
+  {
+   "no": "2399",
+   "word": "in apple-pie order",
+   "ph": "",
+   "pos": "숙",
+   "mean": "정돈된",
+   "ex": "He had left everything <b>in apple-pie order</b>.",
+   "exKo": "그는 모든 것을 정돈된 상태로 두었다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2400",
+   "word": "in the nick of time",
+   "ph": "",
+   "pos": "숙",
+   "mean": "시간에 맞추어, 빠듯하게",
+   "ex": "I was able to pull the plane up <b>in the nick of time</b>.",
+   "exKo": "나는 가까스로 비행기를 끌어올릴 수 있었다.",
+   "derived": [],
+   "syn": [
+    [
+     "punctually",
+     "시간대로, 엄수해서"
+    ]
+   ]
+  }
+ ]
+}
