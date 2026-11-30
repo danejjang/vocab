@@ -1,0 +1,911 @@
+{
+ "day": "DAY 45",
+ "words": [
+  {
+   "no": "2201",
+   "word": "passionate",
+   "ph": "[pǽʃənit]",
+   "pos": "형",
+   "mean": "격정적인, 열렬한",
+   "ex": "Also, they are the most <b>passionate</b> teachers in the whole world!",
+   "exKo": "또한 그들은 이 세상에서 가장 열정적인 교사들이야!",
+   "derived": [],
+   "syn": [
+    [
+     "zealous",
+     "열광적인, 열심인"
+    ],
+    [
+     "enthusiastic",
+     "열광적인"
+    ]
+   ]
+  },
+  {
+   "no": "2202",
+   "word": "immune",
+   "ph": "[imjúːn]",
+   "pos": "형",
+   "mean": "면역성이 있는, -에 면역이 된, -이 면제되는",
+   "ex": "Our <b>immune</b> systems are killing billions of germs right now.",
+   "exKo": "우리의 면역 체계는 지금 이 순간에도 엄청난 양의 세균들을 죽이고 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "exempt",
+     "-을 면하는"
+    ]
+   ]
+  },
+  {
+   "no": "2203",
+   "word": "approximate",
+   "ph": "[əpráksəmit]",
+   "pos": "형·동",
+   "mean": "(형) 대강의 / (동) -을 비슷하게 하다",
+   "ex": "He is a native Australian but can <b>approximate</b> a strong New York City accent.",
+   "exKo": "그는 호주 토박이이지만 뉴욕의 강한 억양을 비슷하게 낼 수 있다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2204",
+   "word": "sensible",
+   "ph": "[sénsəbl]",
+   "pos": "형",
+   "mean": "합리적인, 분별 있는, 실용적인, -을 의식하고 있는",
+   "ex": "We figured the <b>sensible</b> thing to do was to wait.",
+   "exKo": "우리는 기다리는 것이 합리적인 처사라고 생각했다.",
+   "derived": [
+    [
+     "⚠ sensitive",
+     "(혼동 주의) 예민한, 민감한"
+    ]
+   ],
+   "syn": [
+    [
+     "prudent",
+     "신중한, 조심성 있는, 세심한, 분별 있는, 현명한"
+    ],
+    [
+     "reasonable",
+     "합리적인, 타당한, 적정한"
+    ]
+   ]
+  },
+  {
+   "no": "2205",
+   "word": "evident",
+   "ph": "[évidənt]",
+   "pos": "형",
+   "mean": "분명한, 명백한",
+   "ex": "It has now become <b>evident</b> to us that a mistake has been made.",
+   "exKo": "실수가 있었다는 것이 이제 우리에게 분명해졌다.",
+   "derived": [],
+   "syn": [
+    [
+     "apparent",
+     "분명한, 명백한"
+    ],
+    [
+     "pronounced",
+     "뚜렷한, 명백한, 단호한"
+    ],
+    [
+     "obvious",
+     "명백한"
+    ]
+   ]
+  },
+  {
+   "no": "2206",
+   "word": "humane",
+   "ph": "[hju(ː)méin]",
+   "pos": "형",
+   "mean": "인도적인",
+   "ex": "Some saw this custom of returning prisoners in exchange for money as a step towards a more <b>humane</b> society.",
+   "exKo": "어떤 사람들은 돈과 교환하여 죄수를 내보내는 이 관습을 보다 더 인도적인 사회로 향하는 한 걸음이라고 보았다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2207",
+   "word": "cordial",
+   "ph": "[kɔ́ːrdʒəl]",
+   "pos": "형",
+   "mean": "친밀한, 다정한, 진심의",
+   "ex": "The two nations have maintained <b>cordial</b> relations for over half a century.",
+   "exKo": "그 두 국가는 반세기 넘게 친밀한 관계를 유지해오고 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "affectionate",
+     "애정 어린, 다정한"
+    ],
+    [
+     "genial",
+     "친절한, 온화한, 따뜻한"
+    ]
+   ]
+  },
+  {
+   "no": "2208",
+   "word": "fuzzy",
+   "ph": "[fʌ́zi]",
+   "pos": "형",
+   "mean": "흐릿한, 정신이 몽롱한",
+   "ex": "Distant objects look <b>fuzzy</b>.",
+   "exKo": "멀리 있는 것이 흐릿하게 보입니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2209",
+   "word": "infallible",
+   "ph": "[infǽləbl]",
+   "pos": "형",
+   "mean": "오류 없는, 신뢰할 수 있는",
+   "ex": "People should not think of themselves as indispensable or <b>infallible</b>.",
+   "exKo": "사람들은 그들 자신이 없어서는 안 되거나 절대 틀리지 않는다고 생각해서는 안 된다.",
+   "derived": [],
+   "syn": [
+    [
+     "unerring",
+     "실책이 없는, 정확한"
+    ],
+    [
+     "flawless",
+     "흠 없는, 완벽한"
+    ],
+    [
+     "credible",
+     "신뢰할 수 있는, 신뢰할 만한"
+    ],
+    [
+     "dependable",
+     "신뢰할 만한, 의존할 수 있는"
+    ]
+   ]
+  },
+  {
+   "no": "2210",
+   "word": "dizzy",
+   "ph": "[dízi]",
+   "pos": "형",
+   "mean": "어지러운, 현기증 나는",
+   "ex": "The children felt <b>dizzy</b> when the merry-go-round stopped.",
+   "exKo": "아이들은 회전목마가 멈추자 현기증을 느꼈다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2211",
+   "word": "naval",
+   "ph": "[néivəl]",
+   "pos": "형",
+   "mean": "해군의, 해상의",
+   "ex": "There is a <b>naval</b> museum open to the public, where thousands of objects are on display.",
+   "exKo": "대중에게 개방된 해군 박물관이 있는데 그곳에는 수천 개의 물건들이 전시되고 있다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2212",
+   "word": "serene",
+   "ph": "[səríːn]",
+   "pos": "형",
+   "mean": "고요한, 평온한",
+   "ex": "Even after death, his <b>serene</b> face reflected his peaceful death.",
+   "exKo": "사망한 후에도 그의 평온한 얼굴은 그가 평안하게 죽었다는 것을 나타냈다.",
+   "derived": [],
+   "syn": [
+    [
+     "calm",
+     "고요한, 조용한"
+    ],
+    [
+     "peaceful",
+     "평화로운, 태평한"
+    ],
+    [
+     "tranquil",
+     "고요한"
+    ]
+   ]
+  },
+  {
+   "no": "2213",
+   "word": "diffident",
+   "ph": "[dífidənt]",
+   "pos": "형",
+   "mean": "내성적인, 소심한",
+   "ex": "There's no need to be so <b>diffident</b> about your achievements — you've done really well!",
+   "exKo": "당신의 성취에 대해 그렇게 소심할 필요가 없다. 당신은 정말로 잘 해냈다.",
+   "derived": [],
+   "syn": [
+    [
+     "bashful",
+     "숫기 없는, 부끄러운"
+    ],
+    [
+     "timid",
+     "소심한, 내성적인"
+    ]
+   ]
+  },
+  {
+   "no": "2214",
+   "word": "adequate",
+   "ph": "[ǽdəkwit]",
+   "pos": "형",
+   "mean": "충분한, 적절한",
+   "ex": "Can plants obtain <b>adequate</b> nourishment from such poor soil?",
+   "exKo": "식물들이 그런 척박한 토양에서 적절한 영양분을 얻을 수 있는가?",
+   "derived": [],
+   "syn": [
+    [
+     "suitable",
+     "적합한"
+    ],
+    [
+     "sufficient",
+     "충분한"
+    ]
+   ]
+  },
+  {
+   "no": "2215",
+   "word": "fortunate",
+   "ph": "[fɔ́ːrtʃənit]",
+   "pos": "형",
+   "mean": "운 좋은, 다행스러운",
+   "ex": "We are <b>fortunate</b> to have food on our tables every day.",
+   "exKo": "우리는 날마다 우리의 식탁에 음식이 있어서 운이 좋은 사람들입니다.",
+   "derived": [],
+   "syn": [
+    [
+     "lucky",
+     "운이 좋은, 행운의"
+    ]
+   ]
+  },
+  {
+   "no": "2216",
+   "word": "tangible",
+   "ph": "[tǽndʒəbl]",
+   "pos": "형",
+   "mean": "유형의, 분명한, 실체적인, 만져서 알 수 있는",
+   "ex": "The president will have to show some <b>tangible</b> results in reducing the deficit.",
+   "exKo": "대통령은 그 적자를 줄일 수 있는 어떤 분명한 성과를 보여주어야 할 것이다.",
+   "derived": [],
+   "syn": [
+    [
+     "palpable",
+     "명백한, 만질 수 있는"
+    ],
+    [
+     "real",
+     "진짜의, 실제의, 진정한"
+    ],
+    [
+     "concrete",
+     "구체적인, 실제적인, 콘크리트"
+    ]
+   ]
+  },
+  {
+   "no": "2217",
+   "word": "obese",
+   "ph": "[oubíːs]",
+   "pos": "형",
+   "mean": "뚱뚱한, 비만인",
+   "ex": "Little is known about the prevalence and impact of headache disorders in <b>obese</b> patients.",
+   "exKo": "비만 환자의 두통 질환의 확산과 영향에 대해서는 거의 알려진 바가 없다.",
+   "derived": [
+    [
+     "obesity",
+     "비만, 과체중"
+    ]
+   ],
+   "syn": [
+    [
+     "fleshy",
+     "뚱뚱한"
+    ],
+    [
+     "plump",
+     "뚱뚱한, 토실토실한"
+    ],
+    [
+     "chubby",
+     "통통한"
+    ]
+   ]
+  },
+  {
+   "no": "2218",
+   "word": "rational",
+   "ph": "[rǽʃənəl]",
+   "pos": "형",
+   "mean": "합리적인, 이성적인",
+   "ex": "A considerable number of voters do not make <b>rational</b> choices.",
+   "exKo": "상당수의 유권자들은 합리적인 선택을 하지 않는다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2219",
+   "word": "illiterate",
+   "ph": "[ilítərit]",
+   "pos": "형·명",
+   "mean": "(형) 문맹의 / (명) 문맹",
+   "ex": "He confided to his friends that he was a computer <b>illiterate</b>.",
+   "exKo": "그는 친구에게 자신이 컴퓨터 문맹이라고 털어놓았다.",
+   "derived": [],
+   "syn": [
+    [
+     "unlettered",
+     "문맹의"
+    ]
+   ]
+  },
+  {
+   "no": "2220",
+   "word": "mature",
+   "ph": "[mətjúər]",
+   "pos": "형·동",
+   "mean": "(형) 성숙한, 나이든 / (동) 성숙해지다",
+   "ex": "She attracted spectators with her <b>mature</b> expressive abilities and high-quality skills.",
+   "exKo": "그녀는 성숙한 표현력과 고도의 기술로 관중들을 매혹했다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2221",
+   "word": "verbal",
+   "ph": "[və́ːrbəl]",
+   "pos": "형",
+   "mean": "언어의, 말로 된",
+   "ex": "They had made a <b>verbal</b> agreement to sell.",
+   "exKo": "그들은 판매를 하기로 구두 합의를 했었다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2222",
+   "word": "remarkable",
+   "ph": "[rimáːrkəbl]",
+   "pos": "형",
+   "mean": "주목할 만한, 놀라운",
+   "ex": "She has a <b>remarkable</b> inner strength.",
+   "exKo": "그녀는 놀라운 정신력을 지녔다.",
+   "derived": [],
+   "syn": [
+    [
+     "extraordinary",
+     "비상한, 비범한"
+    ]
+   ]
+  },
+  {
+   "no": "2223",
+   "word": "brilliant",
+   "ph": "[bríljənt]",
+   "pos": "형",
+   "mean": "훌륭한, 멋진, 뛰어난",
+   "ex": "The play was a <b>brilliant</b> success.",
+   "exKo": "그 연극은 눈부신 성공을 거두었다.",
+   "derived": [],
+   "syn": [
+    [
+     "bright",
+     "밝은, 영리한"
+    ],
+    [
+     "dazzling",
+     "눈부신, 빛나는"
+    ]
+   ]
+  },
+  {
+   "no": "2224",
+   "word": "irresistible",
+   "ph": "[ìrizístəbl]",
+   "pos": "형",
+   "mean": "저항할 수 없는, 압도적인",
+   "ex": "This <b>irresistible</b> urge to sleep can happen repeatedly in a single day.",
+   "exKo": "이 억누를 수 없는 수면 욕구는 하루에도 반복해서 일어날 수 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "overwhelming",
+     "압도적인"
+    ]
+   ]
+  },
+  {
+   "no": "2225",
+   "word": "dormant",
+   "ph": "[dɔ́ːrmənt]",
+   "pos": "형",
+   "mean": "성장을 중단한, 휴면기의",
+   "ex": "Avoiding the heat and drought, the toad remains <b>dormant</b> for eight or nine months.",
+   "exKo": "그 두꺼비는 더위와 가뭄을 피해서 8-9개월 동안 휴면 상태에 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "inactive",
+     "활동치 않는, 활발하지 않은"
+    ],
+    [
+     "inert",
+     "움직일 수 없는, 불활성의"
+    ]
+   ]
+  },
+  {
+   "no": "2226",
+   "word": "civil",
+   "ph": "[sívəl]",
+   "pos": "형",
+   "mean": "시민의, 민간의, 예의바른",
+   "ex": "The government influences all levels of <b>civil</b> life and always watches its people.",
+   "exKo": "정부는 모든 단계의 시민 생활에 영향을 미치고 항상 국민을 감시한다.",
+   "derived": [],
+   "syn": [
+    [
+     "courteous",
+     "공손한"
+    ],
+    [
+     "polite",
+     "예의바른"
+    ]
+   ]
+  },
+  {
+   "no": "2227",
+   "word": "irreversible",
+   "ph": "[ìrivə́ːrsəbl]",
+   "pos": "형",
+   "mean": "돌이킬 수 없는, 되돌릴 수 없는",
+   "ex": "Fossil fuels such as coal, petroleum, and natural gas have caused <b>irreversible</b> damage to the environment.",
+   "exKo": "석탄, 석유, 천연가스와 같은 화석연료는 환경에 돌이킬 수 없는 피해를 야기해왔다.",
+   "derived": [],
+   "syn": [
+    [
+     "irrevocable",
+     "취소할 수 없는"
+    ],
+    [
+     "unalterable",
+     "바꿀 수 없는"
+    ]
+   ]
+  },
+  {
+   "no": "2228",
+   "word": "mere",
+   "ph": "[miər]",
+   "pos": "형",
+   "mean": "단순한, 단지",
+   "ex": "It can't be a <b>mere</b> coincidence that Sean and Jessie left the party at the same time.",
+   "exKo": "션과 제시가 동시에 파티를 떠났다는 것은 단순한 우연의 일치일 수가 없다.",
+   "derived": [],
+   "syn": [
+    [
+     "only",
+     "단지, 오직"
+    ],
+    [
+     "sheer",
+     "순전한"
+    ]
+   ]
+  },
+  {
+   "no": "2229",
+   "word": "impeccable",
+   "ph": "[impékəbl]",
+   "pos": "형",
+   "mean": "흠잡을 데 없는, 완벽한",
+   "ex": "I personally send absolute praise to our commandos for the <b>impeccable</b> rescue operation.",
+   "exKo": "나는 개인적으로 흠잡을 데 없는 구조 작전을 펼친 특공대원들에게 절대적인 찬사를 보낸다.",
+   "derived": [],
+   "syn": [
+    [
+     "perfect",
+     "완벽한, 완전한"
+    ],
+    [
+     "exquisite",
+     "정교한, 절묘한"
+    ],
+    [
+     "flawless",
+     "흠 없는, 완벽한"
+    ],
+    [
+     "unblemished",
+     "결점이 없는"
+    ]
+   ]
+  },
+  {
+   "no": "2230",
+   "word": "savage",
+   "ph": "[sǽvidʒ]",
+   "pos": "형",
+   "mean": "야만인, 야만적인, 잔인한",
+   "ex": "The detective was assigned to investigate the <b>savage</b> murder of a young woman.",
+   "exKo": "그 형사는 한 젊은 여성을 상대로 발생한 잔인한 살인 사건의 조사를 맡게 되었다.",
+   "derived": [],
+   "syn": [
+    [
+     "cruel",
+     "잔인한, 무자비한"
+    ],
+    [
+     "violent",
+     "폭력적인"
+    ],
+    [
+     "brutal",
+     "잔인한"
+    ]
+   ]
+  },
+  {
+   "no": "2231",
+   "word": "mortal",
+   "ph": "[mɔ́ːrtəl]",
+   "pos": "형·명",
+   "mean": "(형) 죽음의 / (명) 사람, 인간",
+   "ex": "The human perspective is a <b>mortal</b> one.",
+   "exKo": "인류의 관점은 영원히 살 수 없다는 것이다.",
+   "derived": [
+    [
+     "⚠ moral",
+     "(혼동 주의) 도덕의, 도덕률"
+    ],
+    [
+     "⚠ morale",
+     "(혼동 주의) 사기"
+    ]
+   ],
+   "syn": [
+    [
+     "human being",
+     "인간, 사람, 인류"
+    ]
+   ]
+  },
+  {
+   "no": "2232",
+   "word": "rustic",
+   "ph": "[rʌ́stik]",
+   "pos": "형",
+   "mean": "시골의, 촌스러운, 소박한",
+   "ex": "This is a golden opportunity for my families to spend a memorable holiday in the <b>rustic</b> charm of the hotel.",
+   "exKo": "이것은 우리 가족이 시골적인 매력의 호텔에서 기억에 남을 휴일을 보낼 황금 같은 기회다.",
+   "derived": [
+    [
+     "rust",
+     "녹, 녹슬다"
+    ]
+   ],
+   "syn": [
+    [
+     "rural",
+     "시골의, 지방의"
+    ]
+   ]
+  },
+  {
+   "no": "2233",
+   "word": "potential",
+   "ph": "[pəténʃəl]",
+   "pos": "형",
+   "mean": "잠재적인, 가능성이 있는",
+   "ex": "The <b>potential</b> readership figures are now much higher and the possibilities are limitless.",
+   "exKo": "잠재적인 독자 수는 훨씬 많으며 가능성은 끝이 없다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2234",
+   "word": "principal",
+   "ph": "[prínsəpəl]",
+   "pos": "형·명",
+   "mean": "(형) 주요한, 주된 / (명) 교장",
+   "ex": "I hope to complete the appointment of <b>principal</b> ministers during tomorrow.",
+   "exKo": "주요 장관직에 대한 임명이 내일 내로 이루어지길 희망합니다.",
+   "derived": [
+    [
+     "⚠ principle",
+     "(혼동 주의) 원칙, 원리, 주의"
+    ]
+   ],
+   "syn": [
+    [
+     "pivotal",
+     "중추의, 회전축의"
+    ],
+    [
+     "important",
+     "중요한"
+    ]
+   ]
+  },
+  {
+   "no": "2235",
+   "word": "trustworthy",
+   "ph": "[trʌ́stwə̀ːrði]",
+   "pos": "형",
+   "mean": "신뢰할 수 있는",
+   "ex": "A mole on one's nose means that he or she is strong-willed and <b>trustworthy</b>.",
+   "exKo": "코의 점은 그 사람이 의지가 강하고 신뢰할 수 있다는 것을 뜻한다.",
+   "derived": [],
+   "syn": [
+    [
+     "reliable",
+     "신뢰할 수 있는, 믿음직한"
+    ]
+   ]
+  },
+  {
+   "no": "2236",
+   "word": "ruthless",
+   "ph": "[rúːθlis]",
+   "pos": "형",
+   "mean": "무자비한, 무정한",
+   "ex": "Poland's population was reduced by 20%, in part as a consequence of the Nazis' <b>ruthless</b> destruction of the Jews.",
+   "exKo": "폴란드의 인구는 약 20퍼센트 감소했는데, 그 중 일부는 나치가 유대인을 무자비하게 살상한 결과였다.",
+   "derived": [],
+   "syn": [
+    [
+     "merciless",
+     "무자비한, 무정한, 냉혹한"
+    ],
+    [
+     "cruel",
+     "잔혹[잔인]한"
+    ]
+   ]
+  },
+  {
+   "no": "2237",
+   "word": "aggressive",
+   "ph": "[əgrésiv]",
+   "pos": "형",
+   "mean": "공격적인, 적극적인",
+   "ex": "His behavior towards her was becoming more and more <b>aggressive</b>.",
+   "exKo": "그녀에 대한 그의 행동이 갈수록 더 공격적이 되어 가고 있었다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2238",
+   "word": "apparent",
+   "ph": "[əpǽrənt]",
+   "pos": "형",
+   "mean": "분명한, -인 것처럼 보이는",
+   "ex": "She received the news with <b>apparent</b> unconcern.",
+   "exKo": "그녀는 그 소식을 분명히 무심하게 받아들였다.",
+   "derived": [],
+   "syn": [
+    [
+     "evident",
+     "명백한, 분명한, 생생한"
+    ],
+    [
+     "pronounced",
+     "뚜렷한, 명백한, 단호한"
+    ]
+   ]
+  },
+  {
+   "no": "2239",
+   "word": "orient",
+   "ph": "[ɔ́ːriənt]",
+   "pos": "형·명·동",
+   "mean": "(형) 동쪽의 / (명) 동양 / (동) 지향하게 하다, 적응하다",
+   "ex": "A long time ago, Europe did not know about the <b>orient</b>.",
+   "exKo": "오래 전에 유럽은 동양에 대해서 알지 못했다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2240",
+   "word": "intelligent",
+   "ph": "[intélidʒənt]",
+   "pos": "형",
+   "mean": "총명한, 똑똑한, 지능적인",
+   "ex": "You're too <b>intelligent</b> to fall for his flattery.",
+   "exKo": "너는 아주 이지적이니 그의 아첨에 넘어가진 않을 거야.",
+   "derived": [],
+   "syn": [
+    [
+     "wise",
+     "지혜가 있는"
+    ],
+    [
+     "smart",
+     "똑똑한"
+    ]
+   ]
+  },
+  {
+   "no": "2241",
+   "word": "remote",
+   "ph": "[rimóut]",
+   "pos": "형",
+   "mean": "외딴, 외진, 먼",
+   "ex": "His theories are somewhat <b>remote</b> from reality.",
+   "exKo": "그의 이론은 현실과 약간 동떨어져 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "distant",
+     "먼"
+    ],
+    [
+     "isolated",
+     "외딴, 외진"
+    ]
+   ]
+  },
+  {
+   "no": "2242",
+   "word": "temperate",
+   "ph": "[témpərit]",
+   "pos": "형",
+   "mean": "온화한, 차분한",
+   "ex": "The weather in Sydney is <b>temperate</b>, with warm summers and cool winters.",
+   "exKo": "시드니의 날씨는 온화하여, 여름에는 따뜻하고 겨울에는 서늘하다.",
+   "derived": [],
+   "syn": [
+    [
+     "mild",
+     "온화한, 유순한, 관대한"
+    ]
+   ]
+  },
+  {
+   "no": "2243",
+   "word": "premature",
+   "ph": "[prìːmətjúər]",
+   "pos": "형",
+   "mean": "시기상조의, 때 이른, 조숙한",
+   "ex": "A judgment that is made before all the factors are known is <b>premature</b>.",
+   "exKo": "모든 요인들이 알려지기 전에 내리는 결정은 시기상조이다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "2244",
+   "word": "subtle",
+   "ph": "[sʌ́tl]",
+   "pos": "형",
+   "mean": "미묘한, 교묘한",
+   "ex": "Her paintings capture the <b>subtle</b> hues of the countryside in autumn.",
+   "exKo": "그녀의 그림들은 가을철 시골 지역의 미묘한 색조를 포착해 담고 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "slight",
+     "대단치 않은, 하찮은"
+    ]
+   ]
+  },
+  {
+   "no": "2245",
+   "word": "alternative",
+   "ph": "[ɔːltə́ːrnətiv]",
+   "pos": "형·명",
+   "mean": "(형) 대체의 / (명) 대안, 양자택일",
+   "ex": "Wearing a hat or limiting time in the sun are two examples of <b>alternative</b>s.",
+   "exKo": "모자를 쓰거나 햇볕 아래에 있는 시간을 제한하는 것은 대안의 두 가지 예이다.",
+   "derived": [],
+   "syn": [
+    [
+     "option",
+     "선택, 선택지"
+    ],
+    [
+     "substitute",
+     "대체물"
+    ]
+   ]
+  },
+  {
+   "no": "2246",
+   "word": "envious",
+   "ph": "[énviəs]",
+   "pos": "형",
+   "mean": "부러워하는, 선망하는",
+   "ex": "And it's a pity, because we live in <b>envious</b> times.",
+   "exKo": "우리가 부러움의 시대에 살고 있다는 것은 정말 안타까운 일이에요.",
+   "derived": [],
+   "syn": [
+    [
+     "jealous",
+     "질투하는, 시기하는"
+    ]
+   ]
+  },
+  {
+   "no": "2247",
+   "word": "Antarctic",
+   "ph": "[æntáːrktik]",
+   "pos": "형·명",
+   "mean": "(형) 남극의, 남극 지방의 / (명) 남극 지방",
+   "ex": "The <b>Antarctic</b> is the world's last great wilderness.",
+   "exKo": "남극은 세상의 마지막 대황무지이다.",
+   "derived": [
+    [
+     "Arctic",
+     "북극의, 북극지방의"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "2248",
+   "word": "inferior",
+   "ph": "[infí(ː)əriər]",
+   "pos": "형·명",
+   "mean": "(형) 열등한, 하위의 / (명) 열등한 사람",
+   "ex": "Modern music is often considered <b>inferior</b> to that of the past.",
+   "exKo": "현대 음악은 흔히 과거의 음악보다 못한 것으로 여겨진다.",
+   "derived": [
+    [
+     "superior",
+     "우월한, 상위의"
+    ]
+   ],
+   "syn": [
+    [
+     "low-class",
+     "하급의"
+    ]
+   ]
+  },
+  {
+   "no": "2249",
+   "word": "mobile",
+   "ph": "[móubəl]",
+   "pos": "형·명",
+   "mean": "(형) 이동하는, 이동식의 / (명) 휴대전화 (-phone)",
+   "ex": "Computers that were used only at the desk have become more <b>mobile</b> now.",
+   "exKo": "책상에서만 사용했던 컴퓨터가 지금은 더욱 이동식이 되었다.",
+   "derived": [],
+   "syn": [
+    [
+     "movable",
+     "가동의, 이동 가능한"
+    ],
+    [
+     "portable",
+     "휴대용의, 이동의"
+    ]
+   ]
+  },
+  {
+   "no": "2250",
+   "word": "shallow",
+   "ph": "[ʃǽlou]",
+   "pos": "형",
+   "mean": "얕은, 얄팍한",
+   "ex": "His work has been criticized for being imitative and <b>shallow</b>.",
+   "exKo": "그의 작품은 모방적이고 얄팍하다고 비판을 받아왔다.",
+   "derived": [],
+   "syn": [
+    [
+     "superficial",
+     "얕은, 표면에 있는, 피상적인"
+    ]
+   ]
+  }
+ ]
+}
