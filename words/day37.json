@@ -1,0 +1,1052 @@
+{
+ "day": "DAY 37",
+ "words": [
+  {
+   "no": "1801",
+   "word": "doubtful",
+   "ph": "[dáutfəl]",
+   "pos": "형",
+   "mean": "의심스러운, 확신이 없는, 불확실한",
+   "ex": "It is <b>doubtful</b> that a 15-year-old could get used to such a situation.",
+   "exKo": "15살 학생이 그런 상황에 익숙해질 수 있는지 의심스럽다.",
+   "derived": [],
+   "syn": [
+    [
+     "suspicious",
+     "의심스러운, 수상한"
+    ],
+    [
+     "questionable",
+     "의심스러운, 수상한"
+    ],
+    [
+     "dubious",
+     "의심스러운, 모호한"
+    ]
+   ]
+  },
+  {
+   "no": "1802",
+   "word": "corrupt",
+   "ph": "[kərʌ́pt]",
+   "pos": "형·동",
+   "mean": "(형) 부패한, 부정직한 / (동) 부패하게 만들다",
+   "ex": "The Washington Post called the city \"the most <b>corrupt</b> little town in America.\"",
+   "exKo": "워싱턴 포스트는 이 도시를 \"미국에서 가장 부패한 작은 마을\"이라고 칭했다.",
+   "derived": [],
+   "syn": [
+    [
+     "depraved",
+     "부패한, 타락한, 사악한"
+    ],
+    [
+     "decayed",
+     "부패한, 썩은, 쇠퇴한"
+    ]
+   ]
+  },
+  {
+   "no": "1803",
+   "word": "static",
+   "ph": "[stǽtik]",
+   "pos": "형·명",
+   "mean": "(형) 정적인 / (명) 잡음, 정전기",
+   "ex": "The movie seems more campy than <b>static</b>.",
+   "exKo": "그 영화는 정적이라기보다는 연극적이었어.",
+   "derived": [],
+   "syn": [
+    [
+     "stationary",
+     "정지된, 고정된"
+    ],
+    [
+     "immobile",
+     "부동의, 움직이지 않는"
+    ]
+   ]
+  },
+  {
+   "no": "1804",
+   "word": "introspective",
+   "ph": "[ìntrəspéktiv]",
+   "pos": "형",
+   "mean": "자기 성찰적인, 내성적인",
+   "ex": "This <b>introspective</b> novel explores how a woman changes herself after leaving her marriage.",
+   "exKo": "이 자기성찰적인 소설은 한 여자가 결혼생활을 끝낸 후에 자신을 어떻게 변화시키는지를 탐구하고 있다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1805",
+   "word": "handy",
+   "ph": "[hǽndi]",
+   "pos": "형",
+   "mean": "편리한, 도움이 되는",
+   "ex": "Unlike the novel, short story, or play, film is not <b>handy</b> to study.",
+   "exKo": "소설이나 단편 소설, 연극과는 다르게, 영화는 공부하기 쉽지 않다.",
+   "derived": [
+    [
+     "in hand",
+     "손에 쥔, 처리 중인, 당면한"
+    ]
+   ],
+   "syn": [
+    [
+     "useful",
+     "유용한"
+    ],
+    [
+     "accessible",
+     "접근하기 쉬운"
+    ]
+   ]
+  },
+  {
+   "no": "1806",
+   "word": "immature",
+   "ph": "[ìmətjúər]",
+   "pos": "형",
+   "mean": "미숙한, 유년기의",
+   "ex": "His teachers always complain about his <b>immature</b> behavior.",
+   "exKo": "그의 선생님들은 그의 미숙한 행동에 대해 항상 불평한다.",
+   "derived": [],
+   "syn": [
+    [
+     "inexperienced",
+     "미숙한, 경험 없는, 익숙하지 않은"
+    ]
+   ]
+  },
+  {
+   "no": "1807",
+   "word": "lenient",
+   "ph": "[líːniənt]",
+   "pos": "형",
+   "mean": "관대한, 느슨한",
+   "ex": "Mrs. Harrington is very strict and is not <b>lenient</b> with students who have misbehaved.",
+   "exKo": "헤링턴 선생님은 매우 엄격하고 잘못을 저지른 학생에게 관대하지 않다.",
+   "derived": [],
+   "syn": [
+    [
+     "indulgent",
+     "관대한"
+    ],
+    [
+     "benign",
+     "친절한, 온화한"
+    ],
+    [
+     "compassionate",
+     "인정 많은, 가엾게 여기는"
+    ],
+    [
+     "generous",
+     "관대한, 후한"
+    ]
+   ]
+  },
+  {
+   "no": "1808",
+   "word": "responsive",
+   "ph": "[rispánsiv]",
+   "pos": "형",
+   "mean": "반응하는, 대응하는",
+   "ex": "The department store is very <b>responsive</b> to the needs of its customers.",
+   "exKo": "그 백화점은 고객의 요구에 즉각 반응한다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1809",
+   "word": "infamous",
+   "ph": "[ínfəməs]",
+   "pos": "형",
+   "mean": "악명 높은, 지독한",
+   "ex": "Al Capone was one of the most <b>infamous</b> gangsters in America.",
+   "exKo": "알 카포네는 미국에서 가장 악명 높은 갱 중의 한 명이었다.",
+   "derived": [],
+   "syn": [
+    [
+     "notorious",
+     "악명 높은, 유명한"
+    ],
+    [
+     "flagrant",
+     "악명 높은, 극악한, 명백한"
+    ]
+   ]
+  },
+  {
+   "no": "1810",
+   "word": "abrupt",
+   "ph": "[əbrʌ́pt]",
+   "pos": "형",
+   "mean": "갑작스런, 퉁명스러운",
+   "ex": "His <b>abrupt</b> change of subject left her floundering helplessly.",
+   "exKo": "그가 갑자기 주제를 바꾸는 바람에 그녀는 난감해서 허둥댔다.",
+   "derived": [],
+   "syn": [
+    [
+     "sudden",
+     "갑작스러운, 돌연한"
+    ]
+   ]
+  },
+  {
+   "no": "1811",
+   "word": "edible",
+   "ph": "[édəbl]",
+   "pos": "형",
+   "mean": "먹을 수 있는, 먹어도 되는",
+   "ex": "As a matter of fact, the wrappers are made with <b>edible</b> materials.",
+   "exKo": "사실, 이 포장지는 먹을 수 있는 재료로 만들어졌답니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1812",
+   "word": "extraordinary",
+   "ph": "[ikstrɔ́ːrdənèri]",
+   "pos": "형·명",
+   "mean": "(형) 비범한, 괴상한 / (명) 특별수당",
+   "ex": "They are ambitious, and that is why they are <b>extraordinary</b>.",
+   "exKo": "그들은 야심차고, 그것이 그들이 비범한 이유이다.",
+   "derived": [],
+   "syn": [
+    [
+     "uncommon",
+     "특이한, 비범한, 이상한"
+    ],
+    [
+     "bizarre",
+     "기괴한, 별난"
+    ],
+    [
+     "odd",
+     "이상한, 특이한"
+    ],
+    [
+     "strange",
+     "이상한, 낯선"
+    ]
+   ]
+  },
+  {
+   "no": "1813",
+   "word": "rare",
+   "ph": "[rɛər]",
+   "pos": "형",
+   "mean": "드문, 진귀한",
+   "ex": "Deaths from the disease are mercifully <b>rare</b>.",
+   "exKo": "그 질병으로 인한 사망은 다행히도 드물다.",
+   "derived": [
+    [
+     "rarely",
+     "거의 - 않다"
+    ]
+   ],
+   "syn": [
+    [
+     "scarce",
+     "드문, 희귀한"
+    ]
+   ]
+  },
+  {
+   "no": "1814",
+   "word": "personal",
+   "ph": "[pə́ːrsənəl]",
+   "pos": "형",
+   "mean": "개인의, 개인적인, 사적인",
+   "ex": "This region makes a person's behavior and controls <b>personal</b> expression.",
+   "exKo": "이 영역은 사람들의 행동을 만들고 개인의 표현을 통제한다.",
+   "derived": [],
+   "syn": [
+    [
+     "private",
+     "민간의, 개인의, 사립의"
+    ],
+    [
+     "individual",
+     "개인의, 개별의, 개개의, 각기 다른"
+    ]
+   ]
+  },
+  {
+   "no": "1815",
+   "word": "zealous",
+   "ph": "[zéləs]",
+   "pos": "형",
+   "mean": "열성적인, 열정 있는",
+   "ex": "The man was <b>zealous</b> in doing his work.",
+   "exKo": "그 남자는 그 일을 하는 데 있어서 열심이었다.",
+   "derived": [],
+   "syn": [
+    [
+     "fervent",
+     "열렬한"
+    ],
+    [
+     "ardent",
+     "열렬한, 열정적인"
+    ]
+   ]
+  },
+  {
+   "no": "1816",
+   "word": "tense",
+   "ph": "[tens]",
+   "pos": "형·동",
+   "mean": "(형) 팽팽한, 긴장한 / (동) 긴장시키다",
+   "ex": "The massage relaxed my <b>tense</b> back muscles.",
+   "exKo": "그 마사지가 내 긴장된 허리 근육을 부드럽게 풀어 주었다.",
+   "derived": [
+    [
+     "⚠ terse",
+     "(혼동 주의) 간결한, 무뚝뚝한"
+    ]
+   ],
+   "syn": [
+    [
+     "urgent",
+     "절박한"
+    ],
+    [
+     "strained",
+     "긴장된"
+    ]
+   ]
+  },
+  {
+   "no": "1817",
+   "word": "vain",
+   "ph": "[vein]",
+   "pos": "형",
+   "mean": "헛된, 자만심이 강한",
+   "ex": "All our efforts were in <b>vain</b>.",
+   "exKo": "우리의 모든 노력이 허사였다.",
+   "derived": [
+    [
+     "in vain",
+     "헛되이, 쓸모없이"
+    ],
+    [
+     "⚠ vein",
+     "(혼동 주의) 정맥, 혈관"
+    ]
+   ],
+   "syn": [
+    [
+     "futile",
+     "헛된"
+    ]
+   ]
+  },
+  {
+   "no": "1818",
+   "word": "formal",
+   "ph": "[fɔ́ːrməl]",
+   "pos": "형",
+   "mean": "공식적인, 형식적인, 정식의",
+   "ex": "The dinner was a <b>formal</b> affair.",
+   "exKo": "그 식사는 격식을 차리는 행사였다.",
+   "derived": [
+    [
+     "informal",
+     "비공식적인, 스스럼없는"
+    ]
+   ],
+   "syn": [
+    [
+     "official",
+     "관계자, 관리, 공식의, 공무원"
+    ]
+   ]
+  },
+  {
+   "no": "1819",
+   "word": "scary",
+   "ph": "[skɛ́(ː)əri]",
+   "pos": "형",
+   "mean": "무서운, 겁나는",
+   "ex": "Children are not allowed to see <b>scary</b> movies because they can contain cruel or bloody scenes.",
+   "exKo": "무서운 영화는 잔인하거나 유혈이 낭자하는 장면을 포함할 수 있으므로 아이들이 시청하는 것은 허락되지 않는다.",
+   "derived": [],
+   "syn": [
+    [
+     "frightening",
+     "무서운, 놀라운"
+    ]
+   ]
+  },
+  {
+   "no": "1820",
+   "word": "scarce",
+   "ph": "[skɛərs]",
+   "pos": "형",
+   "mean": "드문, 부족한",
+   "ex": "Details of the accident are <b>scarce</b>.",
+   "exKo": "그 사고에 대한 자세한 내용은 드물다.",
+   "derived": [
+    [
+     "scarcely",
+     "거의 - 않다, 간신히 -하다"
+    ],
+    [
+     "rarely",
+     "거의 -않다"
+    ]
+   ],
+   "syn": [
+    [
+     "insufficient",
+     "불충분한"
+    ],
+    [
+     "rare",
+     "드문, 진귀한"
+    ]
+   ]
+  },
+  {
+   "no": "1821",
+   "word": "certain",
+   "ph": "[sə́ːrtən]",
+   "pos": "형",
+   "mean": "확실한, 틀림없는, 어떤",
+   "ex": "They know for <b>certain</b> that the shorter the winter nights get, the nearer spring is at hand.",
+   "exKo": "사람들은 겨울 밤이 더 짧아질수록 봄이 눈앞에 더 가까이 다가왔다는 것을 확실하게 알게 됩니다.",
+   "derived": [],
+   "syn": [
+    [
+     "obvious",
+     "분명한, 명백한, 확실한"
+    ],
+    [
+     "absolute",
+     "절대적인, 완전한"
+    ],
+    [
+     "definite",
+     "확실한, 분명한"
+    ]
+   ]
+  },
+  {
+   "no": "1822",
+   "word": "raw",
+   "ph": "[rɔː]",
+   "pos": "형",
+   "mean": "날것의, 익히지 않은, 원료 그대로의",
+   "ex": "The cost of <b>raw</b> materials has risen so significantly that we have to raise the price of the product.",
+   "exKo": "원자재 값이 크게 올라서 우리는 제품의 가격을 올려야 한다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1823",
+   "word": "bilingual",
+   "ph": "[bailíŋgwəl]",
+   "pos": "형",
+   "mean": "이중 언어를 사용하는",
+   "ex": "She is <b>bilingual</b> in English and Punjabi.",
+   "exKo": "그녀는 영어와 펀잡어 두 개 언어를 한다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1824",
+   "word": "barren",
+   "ph": "[bǽrən]",
+   "pos": "형",
+   "mean": "척박한, 열매가 안 열리는, 불임의",
+   "ex": "The trees grow well even in <b>barren</b> soil.",
+   "exKo": "그 나무는 척박한 땅에서도 잘 자란다.",
+   "derived": [
+    [
+     "⚠ barrel",
+     "(혼동 주의) 통, 배럴"
+    ]
+   ],
+   "syn": [
+    [
+     "infertile",
+     "메마른, 불모의"
+    ],
+    [
+     "sterile",
+     "메마른, 불모의, 불임"
+    ],
+    [
+     "fruitless",
+     "무익한, 헛된"
+    ]
+   ]
+  },
+  {
+   "no": "1825",
+   "word": "contribution",
+   "ph": "[kàntrəbjúːʃən]",
+   "pos": "명",
+   "mean": "기여, 공헌",
+   "ex": "His <b>contribution</b> to the success of the project was significant, especially in developing the main algorithm.",
+   "exKo": "그 프로젝트의 성공에 있어 그의 기여는 중대했는데, 특히 주요 알고리즘을 개발하는 데 있어서 그랬다.",
+   "derived": [
+    [
+     "contribute to + 명사",
+     "-에 기여하다, -를 가중시키다"
+    ]
+   ],
+   "syn": [
+    [
+     "input",
+     "투입"
+    ],
+    [
+     "aid",
+     "도움"
+    ]
+   ]
+  },
+  {
+   "no": "1826",
+   "word": "talkative",
+   "ph": "[tɔ́ːkətiv]",
+   "pos": "형",
+   "mean": "말이 많은, 수다스러운",
+   "ex": "There are various reasons why some children are not as <b>talkative</b> as others of the same age.",
+   "exKo": "몇몇 아이들이 같은 나이의 다른 아이들만큼 말이 많지 않은 데에는 여러 가지 이유가 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "wordy",
+     "말수가 많은, 장황한"
+    ],
+    [
+     "verbose",
+     "말이 많은, 장황한"
+    ],
+    [
+     "loquacious",
+     "말이 많은, 수다스러운"
+    ]
+   ]
+  },
+  {
+   "no": "1827",
+   "word": "capricious",
+   "ph": "[kəpríʃəs]",
+   "pos": "형",
+   "mean": "변덕스러운, 예측할 수 없는",
+   "ex": "Companies should pay attention not to <b>capricious</b> politics, but to consumers at home and abroad.",
+   "exKo": "기업들은 변덕스러운 정치가 아니라 국내외 소비자들에게 관심을 기울여야 한다.",
+   "derived": [],
+   "syn": [
+    [
+     "fickle",
+     "변덕스러운"
+    ],
+    [
+     "erratic",
+     "변덕스러운, 별난"
+    ]
+   ]
+  },
+  {
+   "no": "1828",
+   "word": "elastic",
+   "ph": "[ilǽstik]",
+   "pos": "형",
+   "mean": "탄력성 있는, 신축성 있는",
+   "ex": "It is a light and soft cap with <b>elastic</b> pads that stiffen upon collision.",
+   "exKo": "그것은 충돌할 때 굳어지는 탄력성 있는 패드가 있는 가볍고 부드러운 모자이다.",
+   "derived": [
+    [
+     "⚠ erratic",
+     "(혼동 주의) 불규칙한, 변덕스러운"
+    ]
+   ],
+   "syn": [
+    [
+     "flexible",
+     "유연한, 신축성 있는, 탄력적인"
+    ]
+   ]
+  },
+  {
+   "no": "1829",
+   "word": "obscure",
+   "ph": "[əbskjúər]",
+   "pos": "형·동",
+   "mean": "(형) 애매모호한 / (동) 모호하게 하다",
+   "ex": "It tells a story. The story can reach into <b>obscure</b> desires.",
+   "exKo": "그것은 이야기를 들려줍니다. 그 이야기는 불분명한 욕구에 도달할 수 있습니다.",
+   "derived": [],
+   "syn": [
+    [
+     "inarticulate",
+     "분명치 않은, 모호한"
+    ],
+    [
+     "ambiguous",
+     "애매한, 모호한, 중의적인"
+    ],
+    [
+     "indefinite",
+     "막연한, 애매한, 불명확한"
+    ]
+   ]
+  },
+  {
+   "no": "1830",
+   "word": "noble",
+   "ph": "[nóubl]",
+   "pos": "형",
+   "mean": "고귀한, 귀족의",
+   "ex": "Although of <b>noble</b> blood, Genghis Khan inherited difficult circumstances in Mongolia.",
+   "exKo": "귀족 가문 출신이었지만 칭기즈 칸은 몽골의 어려운 환경을 물려받았다.",
+   "derived": [],
+   "syn": [
+    [
+     "lofty",
+     "고귀한, 높은"
+    ],
+    [
+     "exalted",
+     "고귀한, 의기양양한"
+    ]
+   ]
+  },
+  {
+   "no": "1831",
+   "word": "imperative",
+   "ph": "[impérətiv]",
+   "pos": "형",
+   "mean": "강제적인, 필수의, 명령적인",
+   "ex": "Simply speaking, it is <b>imperative</b> for pregnant women to avoid alcohol.",
+   "exKo": "간단히 말해서, 임신한 여성은 반드시 술을 피해야만 한다.",
+   "derived": [],
+   "syn": [
+    [
+     "compulsory",
+     "의무적인, 강제적인"
+    ],
+    [
+     "obligatory",
+     "의무적인, 필수의"
+    ],
+    [
+     "mandatory",
+     "의무적인, 명령의"
+    ]
+   ]
+  },
+  {
+   "no": "1832",
+   "word": "prior",
+   "ph": "[práiər]",
+   "pos": "형",
+   "mean": "앞의, 사전의, 이전의",
+   "ex": "If I had not had the <b>prior</b> engagement, I could have accepted the dinner invitation.",
+   "exKo": "내가 그 선약이 없었다면 그 저녁식사 초대에 응할 수 있었을 텐데.",
+   "derived": [],
+   "syn": [
+    [
+     "previous",
+     "앞의, 이전의"
+    ]
+   ]
+  },
+  {
+   "no": "1833",
+   "word": "feminine",
+   "ph": "[fémənin]",
+   "pos": "형",
+   "mean": "여성의, 여성스러운, 상냥한",
+   "ex": "That dress makes you look very <b>feminine</b>.",
+   "exKo": "그 드레스를 입으니 너 정말 여성스러워 보여.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1834",
+   "word": "cautious",
+   "ph": "[kɔ́ːʃəs]",
+   "pos": "형",
+   "mean": "조심스러운, 신중한",
+   "ex": "They might look slow and indecisive, but they just like to be <b>cautious</b> when making decisions.",
+   "exKo": "그들이 느리고 우유부단해 보일지도 모르지만, 그들은 그저 결정을 내릴 때 신중한 것을 좋아할 뿐입니다.",
+   "derived": [],
+   "syn": [
+    [
+     "wary",
+     "조심하는, 신중한"
+    ],
+    [
+     "discreet",
+     "신중한, 분별력 있는"
+    ],
+    [
+     "circumspect",
+     "신중한, 조심성 있는"
+    ]
+   ]
+  },
+  {
+   "no": "1835",
+   "word": "autonomous",
+   "ph": "[ɔːtánəməs]",
+   "pos": "형",
+   "mean": "자주적인, 자율적인, 자치권제의",
+   "ex": "Laws need to be passed to allow fully <b>autonomous</b> robots to work.",
+   "exKo": "이 자율 로봇이 자신의 업무를 수행하기 위해서는 관련법들이 통과되어야 한다.",
+   "derived": [
+    [
+     "autonomous vehicle",
+     "자율주행차"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "1836",
+   "word": "hostile",
+   "ph": "[hástəl]",
+   "pos": "형",
+   "mean": "적대적인, 호전적인",
+   "ex": "He is a black activist who is known for his <b>hostile</b> attitude toward the Jewish community.",
+   "exKo": "그는 흑인 운동가인데, 유대인 사회에 대한 그의 적대적인 태도로 유명하다.",
+   "derived": [
+    [
+     "hostility",
+     "적개심, 적대"
+    ]
+   ],
+   "syn": [
+    [
+     "antagonistic",
+     "적대적인, 반대의"
+    ]
+   ]
+  },
+  {
+   "no": "1837",
+   "word": "juvenile",
+   "ph": "[dʒúːvənàil]",
+   "pos": "형·명",
+   "mean": "(형) 청소년의, 유치한 / (명) 청소년",
+   "ex": "<b>Juvenile</b> Court handles matters involving children under the age of eighteen.",
+   "exKo": "소년 법원은 18세 이하의 아동과 관련된 문제들을 다룬다.",
+   "derived": [],
+   "syn": [
+    [
+     "adolescent",
+     "청소년, 청년"
+    ],
+    [
+     "childish",
+     "어린아이의, 유치한"
+    ]
+   ]
+  },
+  {
+   "no": "1838",
+   "word": "legitimate",
+   "ph": "[lidʒítəmit]",
+   "pos": "형",
+   "mean": "합법의, 정당한",
+   "ex": "Was Elizabeth I truly the <b>legitimate</b> heir to the English throne?",
+   "exKo": "엘리자베스 1세는 잉글랜드의 왕위에 적법한 계승자였는가?",
+   "derived": [],
+   "syn": [
+    [
+     "rightful",
+     "합법적인, 적법의, 공정한"
+    ],
+    [
+     "lawful",
+     "합법적인"
+    ]
+   ]
+  },
+  {
+   "no": "1839",
+   "word": "urgent",
+   "ph": "[ə́ːrdʒənt]",
+   "pos": "형",
+   "mean": "긴급한, 다급한",
+   "ex": "She apologized for the intrusion but said she had an <b>urgent</b> message.",
+   "exKo": "그녀는 마음대로 들어와서 죄송하지만 (전해야 할) 급한 전갈이 있다고 했다.",
+   "derived": [],
+   "syn": [
+    [
+     "pressing",
+     "시급한, 긴급한"
+    ]
+   ]
+  },
+  {
+   "no": "1840",
+   "word": "definite",
+   "ph": "[défənit]",
+   "pos": "형",
+   "mean": "확실한, 분명한",
+   "ex": "This is a <b>definite</b> solution for humans and Earth.",
+   "exKo": "이것은 인류와 지구를 위한 명확한 해결책이다.",
+   "derived": [],
+   "syn": [
+    [
+     "apparent",
+     "분명한, 명백한"
+    ],
+    [
+     "obvious",
+     "분명한, 명백한"
+    ],
+    [
+     "evident",
+     "명백한, 분명한"
+    ],
+    [
+     "pronounced",
+     "뚜렷한, 명백한, 단호한"
+    ]
+   ]
+  },
+  {
+   "no": "1841",
+   "word": "credible",
+   "ph": "[krédəbl]",
+   "pos": "형",
+   "mean": "믿을 수 있는, 믿을 만한",
+   "ex": "A <b>credible</b> argument is always supported by evidence.",
+   "exKo": "신뢰할 수 있는 논쟁은 항상 증거로 뒷받침됩니다.",
+   "derived": [
+    [
+     "incredible",
+     "믿을 수 없는"
+    ],
+    [
+     "credulous",
+     "잘 속는, 귀가 얇은"
+    ],
+    [
+     "credit",
+     "신용, 신용카드"
+    ],
+    [
+     "creed",
+     "신조, 신념"
+    ],
+    [
+     "discreet",
+     "신중한, 조심스러운"
+    ]
+   ],
+   "syn": [
+    [
+     "reliable",
+     "신뢰할 만한, 믿을 만한"
+    ],
+    [
+     "trustworthy",
+     "신뢰할 수 있는"
+    ],
+    [
+     "dependable",
+     "의존할 수 있는, 신뢰할 만한"
+    ]
+   ]
+  },
+  {
+   "no": "1842",
+   "word": "electronic",
+   "ph": "[ilektránik]",
+   "pos": "형",
+   "mean": "전자의, 전자 장비와 관련된",
+   "ex": "The brightness of <b>electronic</b> devices suppresses melatonin, a hormone that regulates the sleep cycle.",
+   "exKo": "전자기기에서 나오는 불빛은 수면 주기를 관장하는 호르몬인 멜라토닌의 분비를 억제합니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1843",
+   "word": "faithful",
+   "ph": "[féiθfəl]",
+   "pos": "형",
+   "mean": "충실한, 독실한, 신의 있는",
+   "ex": "Now the priest is hoping to find a new home for the <b>faithful</b> dog.",
+   "exKo": "이제 그 신부님은 그 충실한 개를 위한 새로운 가정을 찾기를 희망합니다.",
+   "derived": [
+    [
+     "faith",
+     "믿음, 신앙, 종교"
+    ]
+   ],
+   "syn": [
+    [
+     "loyal",
+     "충성스러운, 충실한"
+    ],
+    [
+     "staunch",
+     "충실한, 확고한, 견실한"
+    ],
+    [
+     "pious",
+     "독실한, 경건한"
+    ]
+   ]
+  },
+  {
+   "no": "1844",
+   "word": "gorgeous",
+   "ph": "[gɔ́ːrdʒəs]",
+   "pos": "형",
+   "mean": "아주 멋진, 선명한",
+   "ex": "The <b>gorgeous</b> dresses worn by the models are made of pure chocolate.",
+   "exKo": "모델들이 입은 멋진 드레스는 순전히 초콜릿으로 만들어졌답니다.",
+   "derived": [],
+   "syn": [
+    [
+     "sublime",
+     "숭고한, 멋진"
+    ],
+    [
+     "splendid",
+     "화려한, 멋진, 눈부신"
+    ],
+    [
+     "magnificent",
+     "멋진, 웅장한, 장엄한"
+    ]
+   ]
+  },
+  {
+   "no": "1845",
+   "word": "grateful",
+   "ph": "[gréitfəl]",
+   "pos": "형",
+   "mean": "고마워하는, 감사하는",
+   "ex": "Being <b>grateful</b> for many things is a very good attitude to have.",
+   "exKo": "많은 것에 감사하는 것은 매우 좋은 태도입니다.",
+   "derived": [],
+   "syn": [
+    [
+     "thankful",
+     "감사하는"
+    ],
+    [
+     "appreciative",
+     "감사하는, 관심 있는"
+    ]
+   ]
+  },
+  {
+   "no": "1846",
+   "word": "imaginable",
+   "ph": "[imǽdʒənəbl]",
+   "pos": "형",
+   "mean": "상상할 수 있는, 상상이 가능한",
+   "ex": "They stock every <b>imaginable</b> type of pasta.",
+   "exKo": "그들은 생각할 수 있는 모든 종류의 파스타를 갖춰 놓고 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "conceivable",
+     "상상할 수 있는"
+    ]
+   ]
+  },
+  {
+   "no": "1847",
+   "word": "aboriginal",
+   "ph": "[æ̀bərídʒənəl]",
+   "pos": "형",
+   "mean": "원주민의, 토착의",
+   "ex": "European scientists were endlessly fascinated and puzzled by <b>Aboriginal</b> customs.",
+   "exKo": "유럽의 과학자들은 호주 원주민의 관습에 끝없이 매혹 당했고 어리둥절했다.",
+   "derived": [],
+   "syn": [
+    [
+     "native",
+     "토착의, 그 지방 고유의"
+    ],
+    [
+     "indigenous",
+     "원산의, 자생의"
+    ]
+   ]
+  },
+  {
+   "no": "1848",
+   "word": "compatible",
+   "ph": "[kəmpǽtəbl]",
+   "pos": "형",
+   "mean": "양립할 수 있는, 조화되는",
+   "ex": "When you improvise, it is important to invent <b>compatible</b> melodies around the original theme.",
+   "exKo": "즉흥연주를 할 때, 본래의 테마와 잘 조화되는 멜로디를 만들어내는 것이 중요하다.",
+   "derived": [
+    [
+     "incompatible",
+     "양립 불가능한"
+    ]
+   ],
+   "syn": [
+    [
+     "harmonious",
+     "조화로운, 화합한, 평화로운"
+    ]
+   ]
+  },
+  {
+   "no": "1849",
+   "word": "upcoming",
+   "ph": "[ʌ́pkʌ̀miŋ]",
+   "pos": "형",
+   "mean": "다가오는, 곧 있을",
+   "ex": "Each person writes down his or her own plans for the <b>upcoming</b> year.",
+   "exKo": "각자 다가오는 해를 위한 자신의 계획을 적는다.",
+   "derived": [
+    [
+     "just around the corner",
+     "임박한"
+    ],
+    [
+     "imminent",
+     "임박한, 목전의"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "1850",
+   "word": "homogeneous",
+   "ph": "[hòumədʒíːniəs]",
+   "pos": "형",
+   "mean": "동종의, 동원의",
+   "ex": "A racially <b>homogeneous</b> neighborhood tends not to allow strangers in.",
+   "exKo": "인종적으로 동질적인 마을은 외지인을 받아들이지 못하는 경향이 있다.",
+   "derived": [
+    [
+     "homogeneity",
+     "동종, 균질"
+    ],
+    [
+     "heterogeneous",
+     "이질의, 이종의, 서로 다른 성질의"
+    ]
+   ],
+   "syn": [
+    [
+     "similar",
+     "비슷한, 유사한"
+    ],
+    [
+     "same",
+     "같은, 똑같은, 동일한"
+    ]
+   ]
+  }
+ ]
+}
