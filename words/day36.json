@@ -1,0 +1,870 @@
+{
+ "day": "DAY 36",
+ "words": [
+  {
+   "no": "1751",
+   "word": "submarine",
+   "ph": "[sʌ̀bməríːn]",
+   "pos": "명",
+   "mean": "잠수함",
+   "ex": "The first <b>submarine</b> that was used for military purposes was built in 1776.",
+   "exKo": "군사적 목적으로 사용된 최초의 잠수함은 1776년에 만들어졌다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1752",
+   "word": "pill",
+   "ph": "[pil]",
+   "pos": "명",
+   "mean": "알약, 정제",
+   "ex": "Some people die from taking too many sleeping <b>pill</b>s at once.",
+   "exKo": "어떤 사람들은 수면제를 한 번에 너무 많이 먹고 죽기도 한다.",
+   "derived": [
+    [
+     "over-the-counter",
+     "(카운터 위에 항상 있는) 일반의약품"
+    ],
+    [
+     "ointment",
+     "연고"
+    ]
+   ],
+   "syn": [
+    [
+     "tablet",
+     "알약, 판"
+    ]
+   ]
+  },
+  {
+   "no": "1753",
+   "word": "plow",
+   "ph": "[plau]",
+   "pos": "명·동",
+   "mean": "(명) 쟁기 / (동) (밭을) 갈다, 경작하다",
+   "ex": "A <b>plow</b> is a farm tool used to break up soil and prepare the land for planting.",
+   "exKo": "쟁기는 토양을 갈아서 경작지를 만드는 데 이용되는 농사 도구이다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1754",
+   "word": "chemistry",
+   "ph": "[kémistri]",
+   "pos": "명",
+   "mean": "화학, 화학 반응",
+   "ex": "This is because a rat's brain <b>chemistry</b> is similar to humans.",
+   "exKo": "쥐 두뇌의 화학적 성질이 인간의 것과 비슷하기 때문이다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1755",
+   "word": "choir",
+   "ph": "[kwáiər]",
+   "pos": "명",
+   "mean": "합창단, 성가대, 성가대석",
+   "ex": "We will be waiting for you and your <b>choir</b>, Maestro Kim!",
+   "exKo": "우리도 당신과 당신의 합창단을 기다리고 있을게요, 마에스트로 김!",
+   "derived": [
+    [
+     "chore",
+     "허드렛일"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "1756",
+   "word": "fin",
+   "ph": "[fin]",
+   "pos": "명",
+   "mean": "지느러미",
+   "ex": "Shark <b>fin</b> soup is a delicacy in China.",
+   "exKo": "상어 지느러미 수프는 중국에서 진미이다.",
+   "derived": [
+    [
+     "scale",
+     "비늘, 규모, 척도"
+    ],
+    [
+     "gill",
+     "아가미"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "1757",
+   "word": "string",
+   "ph": "[striŋ]",
+   "pos": "명",
+   "mean": "일련 (a - of 일련의), 끈, 줄",
+   "ex": "Beyonce Knowles gained recognition as a talented and very marketable singer with a <b>string</b> of hit singles.",
+   "exKo": "비욘세 놀스는 일련의 히트곡들과 함께 재능 있고 매우 시장성이 있는 가수로서 인정을 받았다.",
+   "derived": [
+    [
+     "⚠ sting",
+     "(혼동 주의) 쏘다, 침"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "1758",
+   "word": "maturity",
+   "ph": "[mətjú(ː)ərəti]",
+   "pos": "명",
+   "mean": "성숙함",
+   "ex": "You must give more credit to the <b>maturity</b> level of young adults.",
+   "exKo": "당신은 젊은 성인들의 성숙함을 더 믿어야만 한다.",
+   "derived": [
+    [
+     "mature",
+     "성숙한, 성숙해지다"
+    ],
+    [
+     "immature",
+     "미숙한, 치기어린"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "1759",
+   "word": "correlation",
+   "ph": "[kɔ̀(ː)rəléiʃən]",
+   "pos": "명",
+   "mean": "상호연관성, 상관관계",
+   "ex": "It is widely known that there is a high <b>correlation</b> between smoking and lung cancer.",
+   "exKo": "흡연과 폐암 사이에 높은 상관관계가 있다는 것은 널리 알려져 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "connection",
+     "연결, 결합"
+    ]
+   ]
+  },
+  {
+   "no": "1760",
+   "word": "stereotype",
+   "ph": "[stériətàip]",
+   "pos": "명·동",
+   "mean": "(명) 고정 관념 / (동) 정형화하다",
+   "ex": "We can find the male and female <b>stereotype</b> in children's literature.",
+   "exKo": "우리는 아동문학에서 남성과 여성에 대한 고정 관념을 찾을 수 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "prejudice",
+     "편견, 선입관"
+    ],
+    [
+     "bias",
+     "편견, 치우침"
+    ]
+   ]
+  },
+  {
+   "no": "1761",
+   "word": "counselor",
+   "ph": "[káunsələr]",
+   "pos": "명",
+   "mean": "상담사, 고문, 변호사",
+   "ex": "So, when you have a problem at school, look for a school <b>counselor</b>!",
+   "exKo": "그러니 학교에서 문제가 발생하면, 학교 상담 선생님을 찾으세요!",
+   "derived": [],
+   "syn": [
+    [
+     "lawyer",
+     "변호사"
+    ],
+    [
+     "attorney",
+     "변호사, 대리인"
+    ]
+   ]
+  },
+  {
+   "no": "1762",
+   "word": "civilization",
+   "ph": "[sìvəlizéiʃən]",
+   "pos": "명",
+   "mean": "문명, 전 세계",
+   "ex": "Egypt was one of the greatest <b>civilization</b>s of the past.",
+   "exKo": "이집트는 과거 가장 위대한 문명 중 하나입니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1763",
+   "word": "slave",
+   "ph": "[sleiv]",
+   "pos": "명",
+   "mean": "노예 제도, 노예",
+   "ex": "Black <b>slave</b>s used to work on the cotton plantations of the southern United States.",
+   "exKo": "흑인 노예들이 미국 남부의 목화 농장에서 일을 했었다.",
+   "derived": [
+    [
+     "slavery",
+     "노예제도, 노예제"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "1764",
+   "word": "conflict",
+   "ph": "[kənflíkt]",
+   "pos": "명·동",
+   "mean": "(명) 갈등, 분쟁 / (동) 상충하다",
+   "ex": "Or do you just agree with other people's opinions to avoid <b>conflict</b>s?",
+   "exKo": "아니면 당신은 갈등을 피하기 위해 그냥 다른 사람들의 의견에 동의하나요?",
+   "derived": [],
+   "syn": [
+    [
+     "dispute",
+     "논쟁, 분쟁, 갈등"
+    ],
+    [
+     "strife",
+     "투쟁, 분쟁, 갈등"
+    ]
+   ]
+  },
+  {
+   "no": "1765",
+   "word": "storage",
+   "ph": "[stɔ́ːridʒ]",
+   "pos": "명",
+   "mean": "저장, 보관",
+   "ex": "We need a safe underground repository for the <b>storage</b> of radioactive material.",
+   "exKo": "우리는 방사성 물질 저장을 위한 안전한 지하 저장소가 필요하다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1766",
+   "word": "sprinter",
+   "ph": "[spríntər]",
+   "pos": "명",
+   "mean": "단거리 주자",
+   "ex": "Usain Bolt is a Jamaican <b>sprinter</b> and three-time World and Olympic gold medalist.",
+   "exKo": "우사인 볼트는 자메이카의 단거리 육상 선수이며 세계 대회와 올림픽에서 세 차례 금메달을 땄다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1767",
+   "word": "detriment",
+   "ph": "[détrəmənt]",
+   "pos": "명",
+   "mean": "손상, 손해, 손실",
+   "ex": "Both a kidney and a tissue of liver can be removed without significant <b>detriment</b>.",
+   "exKo": "신장과 간 조직은 심각한 손상 없이 제거될 수 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "damage",
+     "손상, 피해, 손해"
+    ]
+   ]
+  },
+  {
+   "no": "1768",
+   "word": "gratitude",
+   "ph": "[grǽtitjùːd]",
+   "pos": "명",
+   "mean": "고마움, 감사",
+   "ex": "May was the month of family and <b>gratitude</b> in Korea.",
+   "exKo": "5월은 한국에서 가정과 감사의 달이었어.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1769",
+   "word": "outfit",
+   "ph": "[áutfìt]",
+   "pos": "명",
+   "mean": "옷, 의상, 복장",
+   "ex": "Besides the design, safety is supposed to be your main concern when it comes to the need of ski <b>outfit</b>.",
+   "exKo": "스키 복장의 필요성에 관해서라면, 디자인 외에도 안전성이 당신의 주요 관심사가 될 것이다.",
+   "derived": [],
+   "syn": [
+    [
+     "costume",
+     "복장, 의상"
+    ],
+    [
+     "dress",
+     "의복, 복장"
+    ]
+   ]
+  },
+  {
+   "no": "1770",
+   "word": "vowel",
+   "ph": "[váuəl]",
+   "pos": "명",
+   "mean": "모음",
+   "ex": "Today, the Korean alphabet has 14 consonants and 10 <b>vowel</b>s.",
+   "exKo": "오늘날, 한글에는 14개의 자음과 10개의 모음이 있습니다.",
+   "derived": [
+    [
+     "consonant",
+     "자음"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "1771",
+   "word": "compassion",
+   "ph": "[kəmpǽʃən]",
+   "pos": "명",
+   "mean": "동정, 연민, 동정심",
+   "ex": "On Christmas, kindness and <b>compassion</b> overflow in every corner of the world.",
+   "exKo": "크리스마스엔 친절과 온정이 세계 곳곳에서 흘러 넘친다.",
+   "derived": [],
+   "syn": [
+    [
+     "sympathy",
+     "동정, 공감, 연민"
+    ],
+    [
+     "empathy",
+     "공감, 동정심, 연민"
+    ],
+    [
+     "pity",
+     "동정, 연민"
+    ]
+   ]
+  },
+  {
+   "no": "1772",
+   "word": "loan",
+   "ph": "[loun]",
+   "pos": "명·동",
+   "mean": "(명) 대출 / (동) 빌려주다",
+   "ex": "On average, American college graduates leave school owing about $25,250 in student <b>loan</b>s.",
+   "exKo": "평균적으로, 미국의 대학 졸업자들은 25,250달러의 학자금 대출의 빚을 안은 채 졸업한다.",
+   "derived": [],
+   "syn": [
+    [
+     "lending",
+     "대출, 금융"
+    ]
+   ]
+  },
+  {
+   "no": "1773",
+   "word": "jar",
+   "ph": "[dʒaːr]",
+   "pos": "명",
+   "mean": "병, 항아리, 단지",
+   "ex": "If mold develops on the surface of jam in a <b>jar</b>, remove it with a spoon.",
+   "exKo": "병 속의 잼 표면에 곰팡이가 자라고 있다면 숟가락으로 제거해라.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1774",
+   "word": "idiot",
+   "ph": "[ídiət]",
+   "pos": "명",
+   "mean": "바보, 멍청이, 백치",
+   "ex": "The <b>idiot</b> box has become a 'third parent' to our children.",
+   "exKo": "그 바보상자는 우리 아이들에게 '제 3의 부모'가 되었다.",
+   "derived": [],
+   "syn": [
+    [
+     "fool",
+     "바보, 속이다, 놀리다"
+    ]
+   ]
+  },
+  {
+   "no": "1775",
+   "word": "warehouse",
+   "ph": "[wɛ́ərhàus]",
+   "pos": "명",
+   "mean": "창고, 도매점",
+   "ex": "The Speicherstadt, or <b>warehouse</b> district, is also popular among tourists.",
+   "exKo": "창고 지대로 알려진 Speicherstadt도 또한 관광객 사이에 인기가 있습니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1776",
+   "word": "kidney",
+   "ph": "[kídni]",
+   "pos": "명",
+   "mean": "신장, 콩팥",
+   "ex": "Potassium helps to wash out toxic substances through our <b>kidney</b>s.",
+   "exKo": "칼륨은 우리의 신장을 통해서 독성 물질을 씻어내도록 돕습니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1777",
+   "word": "spotlight",
+   "ph": "[spátlàit]",
+   "pos": "명",
+   "mean": "스포트라이트, 주목",
+   "ex": "Chile has been in the <b>spotlight</b> following the successful rescue of 33 miners.",
+   "exKo": "서른 세 명의 광부를 성공적으로 구조한 후에 칠레는 세간의 주목을 받아왔다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1778",
+   "word": "statesman",
+   "ph": "[stéitsmən]",
+   "pos": "명",
+   "mean": "정치가, 정치인",
+   "ex": "He was a soldier who fought for the country and now is a respected elder <b>statesman</b>.",
+   "exKo": "그는 조국을 위해 싸운 군인이었으며 지금은 존경 받는 원로 정치인이다.",
+   "derived": [],
+   "syn": [
+    [
+     "politician",
+     "정치가"
+    ]
+   ]
+  },
+  {
+   "no": "1779",
+   "word": "labor",
+   "ph": "[léibər]",
+   "pos": "명·동",
+   "mean": "(명) 노동, 노력 / (동) 일하다, 노력하다",
+   "ex": "After almost fifty years of <b>labor</b>, this tiny hunting lodge had been transformed into an enormous palace.",
+   "exKo": "거의 50년 동안 노력한 끝에, 이 작은 사냥꾼 오두막은 거대한 궁전으로 변모했다.",
+   "derived": [
+    [
+     "labor union",
+     "노동조합(= trade union)"
+    ],
+    [
+     "laborious",
+     "힘든, 고된"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "1780",
+   "word": "cunning",
+   "ph": "[kʌ́niŋ]",
+   "pos": "형",
+   "mean": "교활한, 간사한",
+   "ex": "Although he is just a 10-year-old boy, he is <b>cunning</b> enough to fool adults.",
+   "exKo": "그는 고작 10살밖에 안 되는 소년이지만 어른을 속일 만큼 교활하다.",
+   "derived": [],
+   "syn": [
+    [
+     "crafty",
+     "교활한"
+    ],
+    [
+     "sly",
+     "교활한, 비열한"
+    ]
+   ]
+  },
+  {
+   "no": "1781",
+   "word": "abuse",
+   "ph": "[əbjúːs]",
+   "pos": "명·동",
+   "mean": "(명) 남용, 학대 / (동) 남용하다, 학대하다",
+   "ex": "The system is open to <b>abuse</b>.",
+   "exKo": "그 시스템은 오용되기 쉽다.",
+   "derived": [],
+   "syn": [
+    [
+     "misuse",
+     "오용하다, 남용하다"
+    ],
+    [
+     "mistreatment",
+     "학대, 혹사"
+    ],
+    [
+     "harass",
+     "괴롭히다, 희롱하다"
+    ]
+   ]
+  },
+  {
+   "no": "1782",
+   "word": "commodity",
+   "ph": "[kəmádəti]",
+   "pos": "명",
+   "mean": "상품, 원자재, 생필품",
+   "ex": "The trade route was lined with thieves, greedy to steal valuable <b>commodities</b> like silk.",
+   "exKo": "그 교역로에는 비단과 같은 값진 상품을 훔치려는 탐욕스러운 도둑들이 즐비했다.",
+   "derived": [],
+   "syn": [
+    [
+     "goods",
+     "상품, 물품, 물자"
+    ],
+    [
+     "merchandise",
+     "상품, 물품"
+    ]
+   ]
+  },
+  {
+   "no": "1783",
+   "word": "norm",
+   "ph": "[nɔːrm]",
+   "pos": "명",
+   "mean": "표준, 규범, 기준",
+   "ex": "Older parents seem to be the <b>norm</b> rather than the exception nowadays.",
+   "exKo": "요즘에는 학부형들이 나이가 많은 것이 예외가 아니라 일반적인 것 같다.",
+   "derived": [
+    [
+     "normal",
+     "정상의, 보통의"
+    ],
+    [
+     "abnormal",
+     "비정상의, 정상이 아닌"
+    ]
+   ],
+   "syn": [
+    [
+     "standard",
+     "표준, 수준"
+    ]
+   ]
+  },
+  {
+   "no": "1784",
+   "word": "germ",
+   "ph": "[dʒəːrm]",
+   "pos": "명",
+   "mean": "세균, 병원균",
+   "ex": "Then the idea of <b>germ</b>s came along.",
+   "exKo": "그리고 나서 세균에 대한 개념이 나타났다.",
+   "derived": [],
+   "syn": [
+    [
+     "virus",
+     "바이러스, 병균"
+    ],
+    [
+     "bacterium",
+     "박테리아, 세균, 균"
+    ],
+    [
+     "pathogen",
+     "병원균"
+    ]
+   ]
+  },
+  {
+   "no": "1785",
+   "word": "discipline",
+   "ph": "[dísəplin]",
+   "pos": "명·동",
+   "mean": "(명) 학업, 훈육, 처벌, 규율, 과목 / (동) 훈련하다, 징계하다",
+   "ex": "Langston Hughes was born in Joplin, Missouri, and graduated from Lincoln University, in which many African-American students have pursued their academic <b>discipline</b>s.",
+   "exKo": "랭스턴 휴즈는 Missouri 주 조플린에서 태어나 많은 아프리카계 미국 학생들이 학업을 추구한 링컨 대학을 졸업했다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1786",
+   "word": "obligation",
+   "ph": "[àbləgéiʃən]",
+   "pos": "명",
+   "mean": "의무, 채무, 계약",
+   "ex": "Through this system the principles of kinship <b>obligation</b> and the morality of sharing food have been emphasized.",
+   "exKo": "이런 시스템을 통해서 친족간 규약이나 음식을 나누는 도덕성의 원리는 강조되어져 왔다.",
+   "derived": [],
+   "syn": [
+    [
+     "liability",
+     "의무, 책임, 부채"
+    ],
+    [
+     "accountability",
+     "책임, 책무, 의무"
+    ]
+   ]
+  },
+  {
+   "no": "1787",
+   "word": "erosion",
+   "ph": "[iróuʒən]",
+   "pos": "명",
+   "mean": "부식, 침식",
+   "ex": "Soil <b>erosion</b> was mitigated by the planting of trees.",
+   "exKo": "토양 침식은 나무를 심음으로써 완화되었다.",
+   "derived": [
+    [
+     "erode",
+     "침식시키다, 무너뜨리다"
+    ]
+   ],
+   "syn": []
+  },
+  {
+   "no": "1788",
+   "word": "perspective",
+   "ph": "[pərspéktiv]",
+   "pos": "명",
+   "mean": "관점, 입장, 원근법",
+   "ex": "One way to face loss is with the <b>perspective</b> of a stock trader.",
+   "exKo": "손실에 직면하는 한 가지 방법은 주식 거래자의 입장으로 바라보는 것이다.",
+   "derived": [],
+   "syn": [
+    [
+     "point of view",
+     "관점, 견지, 생각"
+    ],
+    [
+     "standpoint",
+     "관점, 입장, 견지"
+    ]
+   ]
+  },
+  {
+   "no": "1789",
+   "word": "fit",
+   "ph": "[fit]",
+   "pos": "형",
+   "mean": "건강한, 탄탄한, 딱 맞는",
+   "ex": "Top athletes have to be very <b>fit</b>.",
+   "exKo": "일류 운동 선수는 몸이 아주 탄탄해야 한다.",
+   "derived": [],
+   "syn": [
+    [
+     "sound",
+     "(몸이) 건강한"
+    ],
+    [
+     "suit",
+     "딱 맞는, 어울리는"
+    ]
+   ]
+  },
+  {
+   "no": "1790",
+   "word": "realm",
+   "ph": "[relm]",
+   "pos": "명",
+   "mean": "영토, 영역, 국토",
+   "ex": "Mapping techniques are being used also in the <b>realm</b> of ideas.",
+   "exKo": "Mapping 기술은 사상의 영역에서도 사용되고 있다.",
+   "derived": [],
+   "syn": [
+    [
+     "territory",
+     "영토, 영역, 지역"
+    ],
+    [
+     "area",
+     "지역, 분야, 영역"
+    ]
+   ]
+  },
+  {
+   "no": "1791",
+   "word": "budget",
+   "ph": "[bʌ́dʒit]",
+   "pos": "명·형·동",
+   "mean": "(명) 예산, 예산안 / (형) 값싼 / (동) 예산을 세우다",
+   "ex": "I am on a tight <b>budget</b>. I only have fifteen dollars to spend.",
+   "exKo": "제 예산이 빠듯합니다. 제가 쓸 수 있는 돈은 15달러뿐입니다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1792",
+   "word": "famine",
+   "ph": "[fǽmin]",
+   "pos": "명",
+   "mean": "기근, 기아",
+   "ex": "In the 1840s, the island of Ireland suffered <b>famine</b>.",
+   "exKo": "1840년대에, 아일랜드 섬은 기근에 시달렸다.",
+   "derived": [],
+   "syn": [
+    [
+     "starvation",
+     "기아, 궁핍, 아사"
+    ]
+   ]
+  },
+  {
+   "no": "1793",
+   "word": "leverage",
+   "ph": "[lévəridʒ]",
+   "pos": "명·동",
+   "mean": "(명) 지렛대, 영향력 / (동) 이용하다",
+   "ex": "Depending on the influencer's <b>leverage</b>, the cost per view differs.",
+   "exKo": "인플루언서의 영향력에 따라, 조회당 비용이 다르다.",
+   "derived": [],
+   "syn": []
+  },
+  {
+   "no": "1794",
+   "word": "hunch",
+   "ph": "[hʌntʃ]",
+   "pos": "명",
+   "mean": "혹, 예감",
+   "ex": "And just because of someone's <b>hunch</b>, I wasn't going to give it up.",
+   "exKo": "그리고 단지 누군가의 예감 때문에, 제가 그것을 포기할 수는 없었죠.",
+   "derived": [],
+   "syn": [
+    [
+     "intuition",
+     "직감, 직관"
+    ],
+    [
+     "premonition",
+     "예감, 전조"
+    ]
+   ]
+  },
+  {
+   "no": "1795",
+   "word": "mastery",
+   "ph": "[mǽstəri]",
+   "pos": "명",
+   "mean": "숙달, 전문기술, 우월",
+   "ex": "This result suggests that the taxi drivers' <b>mastery</b> can be generalized to new and unknown areas.",
+   "exKo": "이 결과는 택시 운전기사들의 전문성이 새롭고 알려지지 않은 지역에도 일반화 될 수 있음을 제시한다.",
+   "derived": [],
+   "syn": [
+    [
+     "adroitness",
+     "기민함, 능숙함, 노련함"
+    ],
+    [
+     "proficiency",
+     "실력, 능숙함"
+    ],
+    [
+     "expertise",
+     "전문분야, 전문기술"
+    ]
+   ]
+  },
+  {
+   "no": "1796",
+   "word": "stern",
+   "ph": "[stəːrn]",
+   "pos": "형",
+   "mean": "엄중한, 강경한",
+   "ex": "The situation required me to have <b>stern</b> discipline.",
+   "exKo": "그 상황은 나에게 확고한 신념을 갖게끔 했다.",
+   "derived": [
+    [
+     "⚠ stem",
+     "(혼동 주의) 줄기, 막다"
+    ]
+   ],
+   "syn": [
+    [
+     "strict",
+     "엄격한"
+    ]
+   ]
+  },
+  {
+   "no": "1797",
+   "word": "vulgar",
+   "ph": "[vʌ́lgər]",
+   "pos": "형",
+   "mean": "저속한, 천박한",
+   "ex": "He's a little bit dignified, but mostly rather <b>vulgar</b>.",
+   "exKo": "그는 좀 품위가 있긴 하지만, 사실 대체로는 좀 저속한 편이에요.",
+   "derived": [],
+   "syn": [
+    [
+     "ignoble",
+     "비열한, 천한, 비천한"
+    ],
+    [
+     "coarse",
+     "음탕한, 거친"
+    ]
+   ]
+  },
+  {
+   "no": "1798",
+   "word": "modest",
+   "ph": "[mádist]",
+   "pos": "형",
+   "mean": "보통의, 겸손한, 적당한",
+   "ex": "<b>Modest</b> people do not hold their heads high, even when they remain at the top of their fields.",
+   "exKo": "겸손한 사람들은 자기 분야에서 최고의 자리에 있더라도 잘난 체를 하지 않는다.",
+   "derived": [],
+   "syn": [
+    [
+     "humble",
+     "겸손한, 초라한, 소박한"
+    ]
+   ]
+  },
+  {
+   "no": "1799",
+   "word": "stingy",
+   "ph": "[stíndʒi]",
+   "pos": "형",
+   "mean": "인색한, 쏘는, 신랄한, 가혹한",
+   "ex": "Don't be so <b>stingy</b> when the poor and the sick seek help.",
+   "exKo": "가난하고 병든 이들이 도움을 구하는데 너무 인색하게 굴지 말아요.",
+   "derived": [],
+   "syn": [
+    [
+     "miserly",
+     "인색한"
+    ],
+    [
+     "mean",
+     "인색한, 의미하다"
+    ],
+    [
+     "penny-pinching",
+     "인색한, 구두쇠인, 긴축 재정의"
+    ]
+   ]
+  },
+  {
+   "no": "1800",
+   "word": "eternal",
+   "ph": "[i(ː)tə́ːrnəl]",
+   "pos": "형",
+   "mean": "영원한, 끊임없는",
+   "ex": "Locals refer to the year-long temperate climate as the \"<b>eternal</b> spring.\"",
+   "exKo": "현지인들은 일년 내내 온화한 기후를 \"영원한 봄\"이라고 말합니다.",
+   "derived": [],
+   "syn": [
+    [
+     "permanent",
+     "영구적인, 영원한"
+    ],
+    [
+     "lasting",
+     "지속되는, 내구력이 있는"
+    ],
+    [
+     "infinite",
+     "무한한, 끝없는"
+    ],
+    [
+     "everlasting",
+     "영원한, 끊임없는"
+    ]
+   ]
+  }
+ ]
+}
